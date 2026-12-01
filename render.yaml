@@ -2,7 +2,7 @@
 # solo te pedirá pegar tu GEMINI_API_KEY.
 services:
   - type: web
-    name: teachers-upc
+    name: teachers-upc-aria
     runtime: python
     plan: free
     buildCommand: pip install -r requirements-render.txt
