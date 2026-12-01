@@ -1,0 +1,717 @@
+id,estudiante_id,docente_id,comentario,puntaje,sentimiento,confianza,curso,etiquetas
+1,1,1,Explica muy bien y resuelve dudas.,10,POSITIVO,0.91,Cálculo 1,
+2,2,1,Exámenes exigentes pero se aprende.,8,NEUTRAL,0.59,Cálculo 1,
+3,3,2,el profesor enseña muy bien solo que no actualiza las fechas de los entregables...,8,NEGATIVO,0.66,Cálculo 1,
+4,3,2,malisimo,2,NEGATIVO,0.93,Cálculo 1,
+5,3,2,el profesor enseña bien pero es muy distraido,8,NEGATIVO,0.55,Cálculo 1,
+6,4,2,MUY BUEN PROFE,10,POSITIVO,0.95,Cálculo 1,
+7,4,1,MALISIMA ,2,NEGATIVO,0.93,Cálculo 1,
+8,4,2,no recomiendo califica mal,6,NEGATIVO,0.68,Cálculo 1,
+9,4,1,tiene apciencia,10,NEUTRAL,0.51,Cálculo 1,
+10,4,3,malisimo,2,NEGATIVO,0.93,Cálculo 1,
+11,4,4,super paciente,10,NEUTRAL,0.56,Cálculo 1,
+12,4,5,super buenooooooooo ,10,POSITIVO,0.91,Cálculo 2,
+13,5,2,el profesor no enseña casi nada y deja todo para ultimo momento ,2,NEGATIVO,0.96,Cálculo 1,
+14,10,2,"el profe ayuda mucho en clases y todo, puedes escribirle al aula virtual y te ayuda resolviendo dudas y aja, pero cuando toca examenes ya fuiste bro, si estas acostumbrado a usar ia, con el no te salvas porque ees muy atento y no deja nada al azar",8,POSITIVO,0.58,Cálculo 1,
+15,14,2,"es el ,meejor y lo recomeindo un monton",10,POSITIVO,0.91,Cálculo 1,
+16,11,12,"Se preocupa de verdad por que aprendamos, pregunta si todos entendieron. Me ayudó a entender temas que en el colegio nunca capté.",7,POSITIVO,0.82,Base de Datos,Paciente;Resuelve dudas;Domina el tema
+17,7,25,Es exigente; si no estudias desde el inicio te complicas. Depende de cómo aprendas tú.,5,NEGATIVO,0.46,Física 1,
+18,15,6,"Llega puntual y aprovecha bien las dos horas de clase. Es muy paciente, te explica las veces que sea necesario.",9,POSITIVO,0.98,Algoritmos,Es puntual;Exigente pero justo
+19,13,26,"El curso es pesado y la profe no lo hace más fácil, pero tampoco es malo. Me ayudó a entender temas que en el colegio nunca capté. No es mala, pero hay mejores opciones para Física 1.",6,POSITIVO,0.52,Física 1,Resuelve dudas;Deja mucha tarea
+20,6,26,"Responde los correos rápido, eso se agradece un montón. Se preocupa de verdad por que aprendamos, pregunta si todos entendieron. Ojalá dicte más cursos.",9,POSITIVO,0.95,Física 1,Paciente
+21,1,25,"Es exigente; si no estudias desde el inicio te complicas. No es malo, pero hay mejores opciones para Física 1.",5,NEGATIVO,0.54,Física 1,Muy recomendado;Poco claro al explicar
+22,7,9,"Deja bastante tarea, pero sí ayuda a llegar preparado al final. Igual se aprueba si te organizas.",6,POSITIVO,0.50,Algoritmos,Explica muy bien;Desorganizado
+23,7,10,"Sus clases son súper dinámicas, nunca me aburrí. Responde los correos rápido, eso se agradece un montón. Ojalá dicte más cursos.",9,POSITIVO,0.93,Algoritmos,Tolerante;Es puntual
+24,3,13,"Las clases están bien, pero a veces llega un poco tarde. No responde los mensajes del aula virtual, te deja en visto días. Se puede llevar.",5,NEGATIVO,0.55,Base de Datos,Domina el tema;No responde mensajes
+25,1,27,"Sabe mucho, pero le cuesta explicar a los que van más lento. Te motiva a investigar más allá de lo que entra en el examen. No es malo, pero hay mejores opciones para Física 1.",6,POSITIVO,0.68,Física 1,
+26,8,4,"Te motiva a investigar más allá de lo que entra en el examen. Me ayudó a entender temas que en el colegio nunca capté. Si llevas Cálculo 1 con ella, vas a aprender de verdad.",7,POSITIVO,0.88,Cálculo 1,Paciente;Buen material de clase;Es puntual
+27,10,10,"Se preocupa de verdad por que aprendamos, pregunta si todos entendieron. Si llevas Algoritmos con ella, vas a aprender de verdad.",9,POSITIVO,0.79,Algoritmos,Es puntual;Califica justo
+28,8,22,"Sus clases son súper dinámicas, nunca me aburrí. La profe explica muy bien, se nota que domina el tema. Gracias a ella aprobé Matemática Discreta sin problemas.",8,POSITIVO,0.91,Matemática Discreta,Muy recomendado;Responde rápido;Paciente
+29,13,19,"El curso es pesado y el profe no lo hace más fácil, pero tampoco es malo. No sube el material a tiempo y hay que estudiar por tu cuenta.",5,NEGATIVO,0.56,Matemática Discreta,Exigente pero justo;Desorganizado
+30,16,19,"Organiza bien el curso desde la primera semana, todo claro.",7,POSITIVO,0.97,Matemática Discreta,Explica muy bien;Exigente pero justo
+31,3,10,"Deja bastante tarea, pero sí ayuda a llegar preparado al final. No es mala, pero hay mejores opciones para Algoritmos.",6,POSITIVO,0.49,Algoritmos,Explica muy bien;No responde mensajes
+32,13,1,"Hace que un curso pesado se sienta llevadero. La recomiendo full, de lo mejor que he tenido en la UPC. El curso es pesado y la profe no lo hace más fácil, pero tampoco es malo. Para Cálculo 1 es de lo mejor.",8,POSITIVO,0.93,Cálculo 1,Muy recomendado;Domina el tema
+33,2,2,"Te motiva a investigar más allá de lo que entra en el examen. Califica justo, si estudias te va bien. Gracias a él aprobé Cálculo 1 sin problemas.",10,POSITIVO,0.81,Cálculo 1,Buen material de clase;Resuelve dudas
+34,16,5,Llega tarde casi todas las clases y luego se queda sin tiempo para el tema. Ojalá mejore para los siguientes ciclos.,3,NEGATIVO,0.95,Cálculo 2,Deja mucha tarea
+35,11,22,Llega puntual y aprovecha bien las dos horas de clase. Volvería a llevar un curso con ella.,9,POSITIVO,0.80,Matemática Discreta,Se preocupa por sus alumnos;Exigente pero justo;Califica justo
+36,1,17,"Pone trabajos grupales enormes con muy poco tiempo. Avanza muy rápido y no le importa si nadie le sigue el ritmo. Si puedes elegir otro horario de Base de Datos, mejor.",3,NEGATIVO,0.98,Base de Datos,Clases aburridas;Llega tarde;Poco claro al explicar
+37,13,21,"Llega tarde casi todas las clases y luego se queda sin tiempo para el tema. Es muy desorganizado, cambia las fechas de las entregas a cada rato.",3,NEGATIVO,0.78,Matemática Discreta,Poco claro al explicar;No responde mensajes;Deja mucha tarea
+38,17,28,Te motiva a investigar más allá de lo que entra en el examen. Sus clases son ordenadas y siempre sube el material a tiempo. Gracias a ella aprobé Redes y Comunicaciones sin problemas.,10,POSITIVO,0.77,Redes y Comunicaciones,Tolerante;Califica justo
+39,12,15,"Sabe mucho, pero le cuesta explicar a los que van más lento.",6,POSITIVO,0.53,Matemática Discreta,Califica justo
+40,9,19,"Responde los correos rápido, eso se agradece un montón. Si llevas Matemática Discreta con él, vas a aprender de verdad.",7,POSITIVO,0.96,Matemática Discreta,Tolerante;Califica justo
+41,19,26,"Responde los correos rápido, eso se agradece un montón. Se preocupa de verdad por que aprendamos, pregunta si todos entendieron. 100% recomendada.",10,POSITIVO,0.83,Física 1,Muy recomendado;Califica justo;Es puntual
+42,5,18,"Muy buena onda, pero sin dejar de enseñar en serio. Da retroalimentación de los trabajos, sabes exactamente en qué fallaste. Califica algo duro, aunque se le entiende cuando explica. Si llevas Matemática Discreta con ella, vas a aprender de verdad.",8,POSITIVO,0.79,Matemática Discreta,Muy recomendado
+43,8,6,Explica con ejemplos de la vida real y así todo se entiende mejor. Volvería a llevar un curso con él.,10,POSITIVO,0.76,Algoritmos,Muy recomendado;Exigente pero justo
+44,13,14,"Normal, cumple con el sílabo pero sin nada especial. No explica bien, solo lee las diapositivas. Se puede llevar.",5,NEGATIVO,0.62,Base de Datos,Califica justo;Poco claro al explicar
+45,15,21,"Sus diapositivas y ejercicios resueltos me salvaron para el parcial. Deja bastante tarea, pero sí ayuda a llegar preparado al final. 100% recomendado.",7,POSITIVO,0.86,Matemática Discreta,Resuelve dudas;Clases dinámicas
+46,9,16,"Fomenta la participación y no hace sentir mal a nadie por equivocarse. La profe explica muy bien, se nota que domina el tema. Si llevas Matemática Discreta con ella, vas a aprender de verdad.",9,POSITIVO,0.90,Matemática Discreta,Paciente;Resuelve dudas;Es puntual
+47,17,12,"Es exigente pero justo, aprendí bastante. Califica justo, si estudias te va bien. Volvería a llevar un curso con ella.",9,POSITIVO,0.84,Base de Datos,Tolerante
+48,5,1,"Su material es bueno, pero las clases a veces se alargan demasiado. Depende de cómo aprendas tú.",6,POSITIVO,0.46,Cálculo 1,
+49,4,20,Sus explicaciones en la pizarra son clarísimas. Para Matemática Discreta es de lo mejor.,8,POSITIVO,0.82,Matemática Discreta,Es puntual;Se preocupa por sus alumnos
+50,9,15,"Deja bastante tarea, pero sí ayuda a llegar preparado al final. Se puede llevar.",5,NEGATIVO,0.68,Matemática Discreta,Tolerante;No responde mensajes
+51,19,9,"Normal, cumple con el sílabo pero sin nada especial. Califica justo, si estudias te va bien.",6,POSITIVO,0.59,Algoritmos,Explica muy bien;Llega tarde
+52,19,24,"Siempre responde las dudas, incluso fuera de clase por el aula virtual. Fomenta la participación y no hace sentir mal a nadie por equivocarse. Para Física 1 es de lo mejor.",9,POSITIVO,0.81,Física 1,Resuelve dudas
+53,20,15,"Sus clases son súper dinámicas, nunca me aburrí. Hace que un curso pesado se sienta llevadero. Las clases están bien, pero a veces llega un poco tarde. 100% recomendado.",7,POSITIVO,0.87,Matemática Discreta,Buen material de clase;Se preocupa por sus alumnos;Explica muy bien
+54,5,20,"La recomiendo full, de lo mejor que he tenido en la UPC. Si llevas Matemática Discreta con ella, vas a aprender de verdad.",8,POSITIVO,0.96,Matemática Discreta,Muy recomendado;Paciente
+55,3,2,"Deja prácticas parecidas al examen, así uno llega preparado. El profe explica muy bien, se nota que domina el tema. 100% recomendado.",9,POSITIVO,0.81,Cálculo 1,Califica justo;Exigente pero justo;Es puntual
+56,5,5,Cuando le preguntas algo responde de mala gana. No acepta sugerencias de los alumnos para mejorar la clase. Ojalá mejore para los siguientes ciclos.,4,NEGATIVO,0.79,Cálculo 2,Clases aburridas;Deja mucha tarea;Poco claro al explicar
+57,20,9,"Se preocupa de verdad por que aprendamos, pregunta si todos entendieron. Deja bastante tarea, pero sí ayuda a llegar preparado al final. Volvería a llevar un curso con él.",8,POSITIVO,0.94,Algoritmos,Tolerante;Paciente
+58,13,23,"Las clases están bien, pero a veces llega un poco tarde. Se puede llevar.",5,NEGATIVO,0.57,Física 1,Es puntual
+59,10,16,"Siempre responde las dudas, incluso fuera de clase por el aula virtual. Fomenta la participación y no hace sentir mal a nadie por equivocarse. Para Matemática Discreta es de lo mejor.",10,POSITIVO,0.76,Matemática Discreta,
+60,17,22,"La profe explica muy bien, se nota que domina el tema. Tiene mucha paciencia con los que nos cuesta el curso. Si llevas Matemática Discreta con ella, vas a aprender de verdad.",9,POSITIVO,0.89,Matemática Discreta,Explica muy bien;Califica justo
+61,17,29,Deja demasiada tarea para un curso de pocos créditos. Ojalá mejore para los siguientes ciclos.,3,NEGATIVO,0.75,Redes y Comunicaciones,Califica duro;Desorganizado
+62,10,17,"Sabe mucho, pero le cuesta explicar a los que van más lento. Es tolerante cuando tienes algún problema y le avisas a tiempo. Depende de cómo aprendas tú.",6,POSITIVO,0.65,Base de Datos,
+63,8,3,"Sus diapositivas y ejercicios resueltos me salvaron para el parcial. Me ayudó a entender temas que en el colegio nunca capté. Si llevas Cálculo 1 con ella, vas a aprender de verdad.",7,POSITIVO,0.90,Cálculo 1,Exigente pero justo;Muy recomendado;Se preocupa por sus alumnos
+64,2,15,"No explica bien, solo lee las diapositivas. Ojalá mejore para los siguientes ciclos.",3,NEGATIVO,0.89,Matemática Discreta,
+65,2,4,Me ayudó a entender temas que en el colegio nunca capté. Sus explicaciones en la pizarra son clarísimas. Gracias a ella aprobé Cálculo 1 sin problemas.,9,POSITIVO,0.78,Cálculo 1,Califica justo;Resuelve dudas;Explica muy bien
+66,19,29,"Explica bien la teoría, pero los ejercicios casi no los practica. Se puede llevar.",5,NEUTRAL,0.55,Redes y Comunicaciones,Paciente;Llega tarde
+67,11,28,"Deja prácticas parecidas al examen, así uno llega preparado. La profe explica muy bien, se nota que domina el tema. 100% recomendada.",9,POSITIVO,0.84,Redes y Comunicaciones,
+68,18,11,"El curso es pesado y el profe no lo hace más fácil, pero tampoco es malo. Se preocupa de verdad por que aprendamos, pregunta si todos entendieron. No es malo, pero hay mejores opciones para Base de Datos.",6,POSITIVO,0.51,Base de Datos,Muy recomendado
+69,10,5,"Muy buena onda, pero sin dejar de enseñar en serio. Fomenta la participación y no hace sentir mal a nadie por equivocarse. Si llevas Cálculo 2 con él, vas a aprender de verdad.",7,POSITIVO,0.76,Cálculo 2,Explica muy bien
+70,1,19,"Es buena persona, aunque sus exámenes son bastante difíciles. Falta seguido y las clases de recuperación son a horas imposibles.",5,NEGATIVO,0.45,Matemática Discreta,Es puntual;Desorganizado
+71,16,18,"Responde dudas, aunque a veces tarda un poco.",6,POSITIVO,0.57,Matemática Discreta,Explica muy bien;Poco claro al explicar
+72,2,14,"Es tolerante cuando tienes algún problema y le avisas a tiempo. Si llevas Base de Datos con ella, vas a aprender de verdad.",8,POSITIVO,0.81,Base de Datos,Clases dinámicas;Buen material de clase;Califica justo
+73,4,11,"Responde dudas, aunque a veces tarda un poco. Responde los correos rápido, eso se agradece un montón.",6,POSITIVO,0.63,Base de Datos,Es puntual;Desorganizado
+74,19,1,Sus explicaciones en la pizarra son clarísimas. Me ayudó a entender temas que en el colegio nunca capté. 100% recomendada.,9,POSITIVO,0.91,Cálculo 1,
+75,14,27,"Siempre responde las dudas, incluso fuera de clase por el aula virtual. Volvería a llevar un curso con él.",8,POSITIVO,0.96,Física 1,Paciente;Se preocupa por sus alumnos
+76,18,27,"Lo recomiendo full, de lo mejor que he tenido en la UPC. Sus diapositivas y ejercicios resueltos me salvaron para el parcial. Gracias a él aprobé Física 1 sin problemas.",9,POSITIVO,0.79,Física 1,Paciente;Explica muy bien;Buen material de clase
+77,15,25,"Me ayudó a entender temas que en el colegio nunca capté. Es buena persona, aunque sus exámenes son bastante difíciles. Si llevas Física 1 con él, vas a aprender de verdad.",7,POSITIVO,0.91,Física 1,Muy recomendado;Se preocupa por sus alumnos
+78,17,9,"Se preocupa de verdad por que aprendamos, pregunta si todos entendieron. Ojalá dicte más cursos.",9,POSITIVO,0.75,Algoritmos,Exigente pero justo
+79,9,22,"Responde los correos rápido, eso se agradece un montón. Es muy paciente, te explica las veces que sea necesario. 100% recomendada.",10,POSITIVO,0.80,Matemática Discreta,Resuelve dudas;Explica muy bien;Muy recomendado
+80,9,22,"Es exigente pero justo, aprendí bastante. Te motiva a investigar más allá de lo que entra en el examen. 100% recomendada.",10,POSITIVO,0.79,Matemática Discreta,Es puntual;Exigente pero justo;Resuelve dudas
+81,9,6,"Califica justo, si estudias te va bien. Organiza bien el curso desde la primera semana, todo claro. Volvería a llevar un curso con él.",7,POSITIVO,0.97,Algoritmos,
+82,1,12,"Hace que un curso pesado se sienta llevadero. La profe explica muy bien, se nota que domina el tema. Volvería a llevar un curso con ella.",8,POSITIVO,0.79,Base de Datos,Califica justo;Exigente pero justo;Se preocupa por sus alumnos
+83,16,17,"Sus clases son súper dinámicas, nunca me aburrí. Deja prácticas parecidas al examen, así uno llega preparado. Al inicio parece estricto, luego entiendes su forma de enseñar. 100% recomendado.",7,POSITIVO,0.79,Base de Datos,Exigente pero justo;Domina el tema
+84,8,24,"Siempre responde las dudas, incluso fuera de clase por el aula virtual. Hace que un curso pesado se sienta llevadero. Deja bastante tarea, pero sí ayuda a llegar preparado al final. Ojalá dicte más cursos.",7,POSITIVO,0.92,Física 1,Exigente pero justo;Se preocupa por sus alumnos;Resuelve dudas
+85,9,14,"Es muy paciente, te explica las veces que sea necesario.",10,POSITIVO,0.92,Base de Datos,Domina el tema
+86,18,15,"Tiene mucha paciencia con los que nos cuesta el curso. Sus clases son súper dinámicas, nunca me aburrí.",7,POSITIVO,0.95,Matemática Discreta,Califica justo;Responde rápido;Clases dinámicas
+87,11,2,"Es exigente pero justo, aprendí bastante. Ojalá dicte más cursos.",9,POSITIVO,0.93,Cálculo 1,Es puntual;Buen material de clase
+88,18,3,"Responde dudas, aunque a veces tarda un poco. Depende de cómo aprendas tú.",6,POSITIVO,0.61,Cálculo 1,Paciente;Poco claro al explicar
+89,19,18,"Hace que un curso pesado se sienta llevadero. Te motiva a investigar más allá de lo que entra en el examen. Si llevas Matemática Discreta con ella, vas a aprender de verdad.",7,POSITIVO,0.86,Matemática Discreta,
+90,5,11,"Es buena persona, aunque sus exámenes son bastante difíciles. Se puede llevar.",6,POSITIVO,0.66,Base de Datos,
+91,15,28,Es tolerante cuando tienes algún problema y le avisas a tiempo. Ojalá dicte más cursos.,9,POSITIVO,0.93,Redes y Comunicaciones,Se preocupa por sus alumnos;Califica justo
+92,9,11,"Hace que un curso pesado se sienta llevadero. Es muy paciente, te explica las veces que sea necesario. Para Base de Datos es de lo mejor.",9,POSITIVO,0.85,Base de Datos,
+93,17,23,"Es exigente; si no estudias desde el inicio te complicas. Califica justo, si estudias te va bien.",6,POSITIVO,0.50,Física 1,Se preocupa por sus alumnos;Clases aburridas
+94,20,17,"Normal, cumple con el sílabo pero sin nada especial. Explica con ejemplos de la vida real y así todo se entiende mejor. Se puede llevar.",6,POSITIVO,0.57,Base de Datos,
+95,13,8,"Sus clases son súper dinámicas, nunca me aburrí. La profe explica muy bien, se nota que domina el tema. Para Algoritmos es de lo mejor.",9,POSITIVO,0.87,Algoritmos,
+96,8,26,"Se preocupa de verdad por que aprendamos, pregunta si todos entendieron. Me ayudó a entender temas que en el colegio nunca capté. Si llevas Física 1 con ella, vas a aprender de verdad.",7,POSITIVO,0.82,Física 1,
+97,19,11,"Se preocupa de verdad por que aprendamos, pregunta si todos entendieron. Sus clases son súper dinámicas, nunca me aburrí. Si llevas Base de Datos con él, vas a aprender de verdad.",8,POSITIVO,0.81,Base de Datos,Domina el tema;Es puntual
+98,1,15,"Califica algo duro, aunque se le entiende cuando explica. Tiene mucha paciencia con los que nos cuesta el curso.",6,POSITIVO,0.47,Matemática Discreta,Es puntual;No responde mensajes
+99,8,27,"Sus clases son súper dinámicas, nunca me aburrí. Siempre responde las dudas, incluso fuera de clase por el aula virtual. Ojalá dicte más cursos.",7,POSITIVO,0.76,Física 1,Domina el tema;Responde rápido;Tolerante
+100,10,2,"Es exigente pero justo, aprendí bastante. Me ayudó a entender temas que en el colegio nunca capté. Si llevas Cálculo 1 con él, vas a aprender de verdad.",8,POSITIVO,0.75,Cálculo 1,Buen material de clase
+101,7,21,"Explica bien la teoría, pero los ejercicios casi no los practica. No es malo, pero hay mejores opciones para Matemática Discreta.",5,NEGATIVO,0.58,Matemática Discreta,Explica muy bien;Deja mucha tarea
+102,17,27,"Me ayudó a entender temas que en el colegio nunca capté. Tiene mucha paciencia con los que nos cuesta el curso. Si llevas Física 1 con él, vas a aprender de verdad.",8,POSITIVO,0.92,Física 1,Domina el tema
+103,7,12,"Responde los correos rápido, eso se agradece un montón. Me ayudó a entender temas que en el colegio nunca capté. Si llevas Base de Datos con ella, vas a aprender de verdad.",10,POSITIVO,0.84,Base de Datos,Paciente;Es puntual
+104,1,26,Explica con ejemplos de la vida real y así todo se entiende mejor. Tiene mucha paciencia con los que nos cuesta el curso. Gracias a ella aprobé Física 1 sin problemas.,10,POSITIVO,0.94,Física 1,Explica muy bien;Responde rápido;Clases dinámicas
+105,1,22,"Hace que un curso pesado se sienta llevadero. Sus clases son súper dinámicas, nunca me aburrí. Volvería a llevar un curso con ella.",9,POSITIVO,0.87,Matemática Discreta,Califica justo;Explica muy bien;Es puntual
+106,10,11,"Es exigente; si no estudias desde el inicio te complicas. Es muy paciente, te explica las veces que sea necesario. Igual se aprueba si te organizas.",6,POSITIVO,0.60,Base de Datos,Domina el tema
+107,12,14,Sus diapositivas y ejercicios resueltos me salvaron para el parcial.,10,POSITIVO,0.77,Base de Datos,Buen material de clase;Resuelve dudas
+108,7,28,"Da retroalimentación de los trabajos, sabes exactamente en qué fallaste. Organiza bien el curso desde la primera semana, todo claro. Ojalá dicte más cursos.",9,POSITIVO,0.86,Redes y Comunicaciones,Exigente pero justo;Buen material de clase
+109,11,29,"No explica bien, solo lee las diapositivas. No responde los mensajes del aula virtual, te deja en visto días. Me costó mucho aprobar Redes y Comunicaciones así.",3,NEGATIVO,0.82,Redes y Comunicaciones,Clases aburridas;Poco claro al explicar;Llega tarde
+110,13,9,"Explica con ejemplos de la vida real y así todo se entiende mejor. Es buena persona, aunque sus exámenes son bastante difíciles.",7,POSITIVO,0.84,Algoritmos,Muy recomendado;Domina el tema;Califica justo
+111,2,13,"Sabe mucho, pero le cuesta explicar a los que van más lento. Se puede llevar.",5,NEGATIVO,0.68,Base de Datos,Se preocupa por sus alumnos;Clases aburridas
+112,14,13,"Se demora mucho en corregir y la retroalimentación es casi nula. Llega tarde casi todas las clases y luego se queda sin tiempo para el tema. Si puedes elegir otro horario de Base de Datos, mejor.",4,NEGATIVO,0.97,Base de Datos,Califica duro;Llega tarde;Desorganizado
+113,14,24,"Sus diapositivas y ejercicios resueltos me salvaron para el parcial. Califica algo duro, aunque se le entiende cuando explica.",8,POSITIVO,0.94,Física 1,Se preocupa por sus alumnos;Es puntual
+114,8,2,"El profe explica muy bien, se nota que domina el tema. 100% recomendado.",10,POSITIVO,0.88,Cálculo 1,Resuelve dudas;Buen material de clase;Se preocupa por sus alumnos
+115,6,12,"El curso es pesado y la profe no lo hace más fácil, pero tampoco es malo. Se puede llevar.",6,POSITIVO,0.52,Base de Datos,Tolerante;Deja mucha tarea
+116,5,28,"Da retroalimentación de los trabajos, sabes exactamente en qué fallaste.",9,POSITIVO,0.90,Redes y Comunicaciones,Domina el tema
+117,10,23,Hace que un curso pesado se sienta llevadero. Explica con ejemplos de la vida real y así todo se entiende mejor. 100% recomendado.,10,POSITIVO,0.95,Física 1,Buen material de clase
+118,9,1,Tiene mucha paciencia con los que nos cuesta el curso. Es tolerante cuando tienes algún problema y le avisas a tiempo. 100% recomendada.,10,POSITIVO,0.91,Cálculo 1,Se preocupa por sus alumnos;Buen material de clase
+119,16,24,"La recomiendo full, de lo mejor que he tenido en la UPC. Me ayudó a entender temas que en el colegio nunca capté.",7,POSITIVO,0.96,Física 1,
+120,18,3,"Es exigente pero justo, aprendí bastante. La profe explica muy bien, se nota que domina el tema. Si llevas Cálculo 1 con ella, vas a aprender de verdad.",7,POSITIVO,0.82,Cálculo 1,Se preocupa por sus alumnos;Califica justo
+121,12,29,Se demora mucho en corregir y la retroalimentación es casi nula. Me costó mucho aprobar Redes y Comunicaciones así.,3,NEGATIVO,0.85,Redes y Comunicaciones,
+122,14,21,"Al inicio parece estricto, luego entiendes su forma de enseñar. Se puede llevar.",6,POSITIVO,0.60,Matemática Discreta,Domina el tema;Llega tarde
+123,20,22,"Responde los correos rápido, eso se agradece un montón. Si llevas Matemática Discreta con ella, vas a aprender de verdad.",9,POSITIVO,0.83,Matemática Discreta,Muy recomendado;Es puntual
+124,14,30,"Al inicio parece estricta, luego entiendes su forma de enseñar. Califica muy duro y no explica por qué te baja puntos. Se puede llevar.",5,NEGATIVO,0.48,Redes y Comunicaciones,
+125,11,9,"Su material es bueno, pero las clases a veces se alargan demasiado. Se puede llevar.",5,NEGATIVO,0.54,Algoritmos,Clases dinámicas
+126,15,11,"Las notas las sube tardísimo, no sabes cómo vas en el curso. Cuando le preguntas algo responde de mala gana. Ojalá mejore para los siguientes ciclos.",4,NEGATIVO,0.77,Base de Datos,Llega tarde;Desorganizado
+127,12,20,Es tolerante cuando tienes algún problema y le avisas a tiempo. Sus clases son ordenadas y siempre sube el material a tiempo. Ojalá dicte más cursos.,10,POSITIVO,0.95,Matemática Discreta,Resuelve dudas;Clases dinámicas
+128,15,29,Cuando le preguntas algo responde de mala gana. Sus criterios de evaluación no son claros. No lo recomendaría para Redes y Comunicaciones.,4,NEGATIVO,0.91,Redes y Comunicaciones,Poco claro al explicar
+129,1,12,"Hace que un curso pesado se sienta llevadero. La profe explica muy bien, se nota que domina el tema. Al inicio parece estricta, luego entiendes su forma de enseñar. Volvería a llevar un curso con ella.",8,POSITIVO,0.81,Base de Datos,Domina el tema;Clases dinámicas
+130,18,6,"Es muy paciente, te explica las veces que sea necesario. Sus explicaciones en la pizarra son clarísimas. Para Algoritmos es de lo mejor.",8,POSITIVO,0.88,Algoritmos,Clases dinámicas;Se preocupa por sus alumnos;Es puntual
+131,16,14,"Siempre responde las dudas, incluso fuera de clase por el aula virtual. Para Base de Datos es de lo mejor.",7,POSITIVO,0.91,Base de Datos,
+132,9,9,Sus explicaciones en la pizarra son clarísimas.,7,POSITIVO,0.86,Algoritmos,Exigente pero justo;Clases dinámicas;Tolerante
+133,14,26,Tiene mucha paciencia con los que nos cuesta el curso. Explica con ejemplos de la vida real y así todo se entiende mejor. Ojalá dicte más cursos.,8,POSITIVO,0.93,Física 1,Exigente pero justo;Explica muy bien;Paciente
+134,9,10,"La profe explica muy bien, se nota que domina el tema. Para Algoritmos es de lo mejor.",9,POSITIVO,0.82,Algoritmos,Califica justo;Buen material de clase
+135,5,3,Es exigente; si no estudias desde el inicio te complicas.,5,NEGATIVO,0.57,Cálculo 1,
+136,7,4,"Sabe mucho, pero le cuesta explicar a los que van más lento. Sus diapositivas y ejercicios resueltos me salvaron para el parcial. Se puede llevar.",6,POSITIVO,0.65,Cálculo 1,Califica justo;Califica duro
+137,2,21,"Llega puntual y aprovecha bien las dos horas de clase. Es muy paciente, te explica las veces que sea necesario. Si llevas Matemática Discreta con él, vas a aprender de verdad.",7,POSITIVO,0.84,Matemática Discreta,
+138,2,17,"Explica bien la teoría, pero los ejercicios casi no los practica. Califica justo, si estudias te va bien. Depende de cómo aprendas tú.",6,POSITIVO,0.45,Base de Datos,
+139,9,28,"Sabe mucho, pero le cuesta explicar a los que van más lento. Igual se aprueba si te organizas.",6,POSITIVO,0.63,Redes y Comunicaciones,Resuelve dudas;Desorganizado
+140,20,25,Avanza muy rápido y no le importa si nadie le sigue el ritmo. No lo recomendaría para Física 1.,3,NEGATIVO,0.97,Física 1,Desorganizado;Llega tarde;No responde mensajes
+141,11,7,"Es buena persona, aunque sus exámenes son bastante difíciles.",6,POSITIVO,0.59,Algoritmos,Tolerante;Clases aburridas
+142,1,3,"Llega tarde casi todas las clases y luego se queda sin tiempo para el tema. No sube el material a tiempo y hay que estudiar por tu cuenta. Si puedes elegir otro horario de Cálculo 1, mejor.",4,NEGATIVO,0.78,Cálculo 1,Califica duro;Poco claro al explicar
+143,6,25,"Al inicio parece estricto, luego entiendes su forma de enseñar. Deja demasiada tarea para un curso de pocos créditos.",5,NEGATIVO,0.67,Física 1,Explica muy bien
+144,18,1,"Es tolerante cuando tienes algún problema y le avisas a tiempo. Fomenta la participación y no hace sentir mal a nadie por equivocarse. Deja bastante tarea, pero sí ayuda a llegar preparado al final. 100% recomendada.",8,POSITIVO,0.87,Cálculo 1,Responde rápido;Domina el tema;Paciente
+145,17,7,Sus criterios de evaluación no son claros. Pone trabajos grupales enormes con muy poco tiempo.,2,NEGATIVO,0.83,Algoritmos,Llega tarde;Deja mucha tarea
+146,16,20,"Sus explicaciones en la pizarra son clarísimas. La recomiendo full, de lo mejor que he tenido en la UPC. 100% recomendada.",10,POSITIVO,0.90,Matemática Discreta,Paciente;Muy recomendado
+147,20,18,Es exigente; si no estudias desde el inicio te complicas. Los exámenes no tienen nada que ver con lo que enseña en clase. Depende de cómo aprendas tú.,5,NEGATIVO,0.60,Matemática Discreta,Buen material de clase;Califica duro
+148,6,30,Fomenta la participación y no hace sentir mal a nadie por equivocarse. Gracias a ella aprobé Redes y Comunicaciones sin problemas.,10,POSITIVO,0.75,Redes y Comunicaciones,Califica justo;Explica muy bien
+149,4,14,"Llega puntual y aprovecha bien las dos horas de clase. Deja prácticas parecidas al examen, así uno llega preparado. 100% recomendada.",8,POSITIVO,0.87,Base de Datos,
+150,14,13,"No responde los mensajes del aula virtual, te deja en visto días. Sus clases son muy aburridas, cuesta mantenerse atento. Ojalá mejore para los siguientes ciclos.",4,NEGATIVO,0.89,Base de Datos,No responde mensajes
+151,5,6,"Organiza bien el curso desde la primera semana, todo claro. Explica con ejemplos de la vida real y así todo se entiende mejor. Ojalá dicte más cursos.",8,POSITIVO,0.91,Algoritmos,Califica justo;Tolerante
+152,19,12,Explica con ejemplos de la vida real y así todo se entiende mejor. Gracias a ella aprobé Base de Datos sin problemas.,8,POSITIVO,0.97,Base de Datos,
+153,9,23,Sus explicaciones en la pizarra son clarísimas. Te motiva a investigar más allá de lo que entra en el examen.,9,POSITIVO,0.94,Física 1,Explica muy bien;Exigente pero justo;Paciente
+154,19,13,"Sus clases son muy aburridas, cuesta mantenerse atento. Avanza muy rápido y no le importa si nadie le sigue el ritmo. Ojalá mejore para los siguientes ciclos.",3,NEGATIVO,0.78,Base de Datos,
+155,6,19,"Su material es bueno, pero las clases a veces se alargan demasiado. Igual se aprueba si te organizas.",6,POSITIVO,0.53,Matemática Discreta,Paciente;Clases aburridas
+156,18,9,"Responde dudas, aunque a veces tarda un poco. Tiene mucha paciencia con los que nos cuesta el curso. Igual se aprueba si te organizas.",6,POSITIVO,0.52,Algoritmos,Resuelve dudas
+157,2,19,"Las clases están bien, pero a veces llega un poco tarde. Lo recomiendo full, de lo mejor que he tenido en la UPC. No es malo, pero hay mejores opciones para Matemática Discreta.",6,POSITIVO,0.49,Matemática Discreta,Buen material de clase;No responde mensajes
+158,19,22,"Sus clases son súper dinámicas, nunca me aburrí. Sus explicaciones en la pizarra son clarísimas.",10,POSITIVO,0.97,Matemática Discreta,Tolerante;Muy recomendado
+159,1,14,"La recomiendo full, de lo mejor que he tenido en la UPC. Gracias a ella aprobé Base de Datos sin problemas.",7,POSITIVO,0.75,Base de Datos,Exigente pero justo
+160,10,3,"Las clases están bien, pero a veces llega un poco tarde. Es exigente pero justo, aprendí bastante. Igual se aprueba si te organizas.",6,POSITIVO,0.48,Cálculo 1,Califica justo
+161,17,13,"Sabe mucho, pero le cuesta explicar a los que van más lento. Igual se aprueba si te organizas.",6,NEUTRAL,0.69,Base de Datos,
+162,14,10,"Organiza bien el curso desde la primera semana, todo claro. Fomenta la participación y no hace sentir mal a nadie por equivocarse. 100% recomendada.",8,POSITIVO,0.79,Algoritmos,Califica justo
+163,14,9,"Siempre responde las dudas, incluso fuera de clase por el aula virtual. Es muy paciente, te explica las veces que sea necesario. Si llevas Algoritmos con él, vas a aprender de verdad.",9,POSITIVO,0.88,Algoritmos,
+164,18,23,"Normal, cumple con el sílabo pero sin nada especial. Da retroalimentación de los trabajos, sabes exactamente en qué fallaste.",6,POSITIVO,0.58,Física 1,Paciente;Clases aburridas
+165,8,29,"Su material es bueno, pero las clases a veces se alargan demasiado. Igual se aprueba si te organizas.",5,NEGATIVO,0.61,Redes y Comunicaciones,Es puntual
+166,11,13,"Sus criterios de evaluación no son claros. No explica bien, solo lee las diapositivas. Ojalá mejore para los siguientes ciclos.",1,NEGATIVO,0.87,Base de Datos,Califica duro
+167,14,4,"Me ayudó a entender temas que en el colegio nunca capté. Sus clases son súper dinámicas, nunca me aburrí. Gracias a ella aprobé Cálculo 1 sin problemas.",7,POSITIVO,0.97,Cálculo 1,Califica justo
+168,12,24,"Deja prácticas parecidas al examen, así uno llega preparado. Sus clases son súper dinámicas, nunca me aburrí. Es exigente; si no estudias desde el inicio te complicas. Volvería a llevar un curso con ella.",7,POSITIVO,0.81,Física 1,Muy recomendado;Exigente pero justo
+169,14,7,"Es muy desorganizado, cambia las fechas de las entregas a cada rato. Avanza muy rápido y no le importa si nadie le sigue el ritmo.",4,NEGATIVO,0.87,Algoritmos,Clases aburridas;Deja mucha tarea
+170,14,19,"Es muy desorganizado, cambia las fechas de las entregas a cada rato. Sus criterios de evaluación no son claros. Me costó mucho aprobar Matemática Discreta así.",4,NEGATIVO,0.90,Matemática Discreta,
+171,17,5,"Al inicio parece estricto, luego entiendes su forma de enseñar. Depende de cómo aprendas tú.",6,POSITIVO,0.59,Cálculo 2,Se preocupa por sus alumnos;Llega tarde
+172,17,19,"Es muy desorganizado, cambia las fechas de las entregas a cada rato. Me costó mucho aprobar Matemática Discreta así.",4,NEGATIVO,0.87,Matemática Discreta,Clases aburridas;Deja mucha tarea
+173,6,6,"Fomenta la participación y no hace sentir mal a nadie por equivocarse. Llega puntual y aprovecha bien las dos horas de clase. Es buena persona, aunque sus exámenes son bastante difíciles.",7,POSITIVO,0.97,Algoritmos,Clases dinámicas;Tolerante;Califica justo
+174,18,6,"Lo recomiendo full, de lo mejor que he tenido en la UPC. Sus diapositivas y ejercicios resueltos me salvaron para el parcial. Para Algoritmos es de lo mejor.",7,POSITIVO,0.88,Algoritmos,Domina el tema;Es puntual;Se preocupa por sus alumnos
+175,1,16,"Es tolerante cuando tienes algún problema y le avisas a tiempo. Si llevas Matemática Discreta con ella, vas a aprender de verdad.",9,POSITIVO,0.86,Matemática Discreta,Buen material de clase
+176,14,18,Explica con ejemplos de la vida real y así todo se entiende mejor. Es tolerante cuando tienes algún problema y le avisas a tiempo. Ojalá dicte más cursos.,8,POSITIVO,0.88,Matemática Discreta,Muy recomendado;Resuelve dudas;Califica justo
+177,12,25,"Sus clases son súper dinámicas, nunca me aburrí. Para Física 1 es de lo mejor.",8,POSITIVO,0.78,Física 1,Muy recomendado
+178,20,28,"Me ayudó a entender temas que en el colegio nunca capté. Responde los correos rápido, eso se agradece un montón. Ojalá dicte más cursos.",9,POSITIVO,0.76,Redes y Comunicaciones,Buen material de clase;Exigente pero justo
+179,19,27,"Es muy paciente, te explica las veces que sea necesario. 100% recomendado.",7,POSITIVO,0.80,Física 1,Paciente
+180,8,16,"La recomiendo full, de lo mejor que he tenido en la UPC. Explica con ejemplos de la vida real y así todo se entiende mejor. Volvería a llevar un curso con ella.",9,POSITIVO,0.93,Matemática Discreta,Buen material de clase
+181,7,23,"Es exigente pero justo, aprendí bastante. Da retroalimentación de los trabajos, sabes exactamente en qué fallaste. 100% recomendado.",8,POSITIVO,0.98,Física 1,Explica muy bien
+182,18,2,"Responde dudas, aunque a veces tarda un poco. Organiza bien el curso desde la primera semana, todo claro. No es malo, pero hay mejores opciones para Cálculo 1.",6,POSITIVO,0.58,Cálculo 1,Responde rápido;Clases aburridas
+183,3,15,"Las clases están bien, pero a veces llega un poco tarde. Sus clases son muy aburridas, cuesta mantenerse atento.",5,NEGATIVO,0.57,Matemática Discreta,Es puntual;Deja mucha tarea
+184,13,27,"Lo recomiendo full, de lo mejor que he tenido en la UPC. Organiza bien el curso desde la primera semana, todo claro. Ojalá dicte más cursos.",7,POSITIVO,0.78,Física 1,Califica justo;Responde rápido
+185,18,30,"Siempre responde las dudas, incluso fuera de clase por el aula virtual. Es muy paciente, te explica las veces que sea necesario. Gracias a ella aprobé Redes y Comunicaciones sin problemas.",10,POSITIVO,0.97,Redes y Comunicaciones,
+186,4,26,Hace que un curso pesado se sienta llevadero. Ojalá dicte más cursos.,10,POSITIVO,0.78,Física 1,Resuelve dudas;Muy recomendado;Tolerante
+187,13,6,Explica con ejemplos de la vida real y así todo se entiende mejor. Tiene mucha paciencia con los que nos cuesta el curso. 100% recomendado.,9,POSITIVO,0.79,Algoritmos,Exigente pero justo;Califica justo;Explica muy bien
+188,1,25,"Su material es bueno, pero las clases a veces se alargan demasiado.",5,NEGATIVO,0.49,Física 1,Muy recomendado
+189,19,20,"La recomiendo full, de lo mejor que he tenido en la UPC.",9,POSITIVO,0.84,Matemática Discreta,Domina el tema;Buen material de clase
+190,17,30,"Fomenta la participación y no hace sentir mal a nadie por equivocarse. La recomiendo full, de lo mejor que he tenido en la UPC.",7,POSITIVO,0.93,Redes y Comunicaciones,Clases dinámicas;Es puntual
+191,7,20,"Organiza bien el curso desde la primera semana, todo claro. Da retroalimentación de los trabajos, sabes exactamente en qué fallaste. Si llevas Matemática Discreta con ella, vas a aprender de verdad.",7,POSITIVO,0.76,Matemática Discreta,
+192,18,4,"Es tolerante cuando tienes algún problema y le avisas a tiempo. Deja prácticas parecidas al examen, así uno llega preparado. Para Cálculo 1 es de lo mejor.",9,POSITIVO,0.90,Cálculo 1,Paciente;Tolerante;Exigente pero justo
+193,10,13,Se demora mucho en corregir y la retroalimentación es casi nula.,4,NEGATIVO,0.93,Base de Datos,Poco claro al explicar
+194,12,5,"Se preocupa de verdad por que aprendamos, pregunta si todos entendieron. Hace que un curso pesado se sienta llevadero.",8,POSITIVO,0.87,Cálculo 2,Resuelve dudas;Paciente;Domina el tema
+195,16,16,"Organiza bien el curso desde la primera semana, todo claro. Sus clases son ordenadas y siempre sube el material a tiempo. Gracias a ella aprobé Matemática Discreta sin problemas.",7,POSITIVO,0.83,Matemática Discreta,Califica justo;Buen material de clase
+196,13,5,"Al inicio parece estricto, luego entiendes su forma de enseñar. Las notas las sube tardísimo, no sabes cómo vas en el curso. Depende de cómo aprendas tú.",5,NEGATIVO,0.58,Cálculo 2,
+197,9,3,"Normal, cumple con el sílabo pero sin nada especial. Depende de cómo aprendas tú.",5,NEGATIVO,0.67,Cálculo 1,Resuelve dudas;Califica duro
+198,6,9,"Responde dudas, aunque a veces tarda un poco. Sus diapositivas y ejercicios resueltos me salvaron para el parcial.",6,POSITIVO,0.48,Algoritmos,Resuelve dudas;Desorganizado
+199,16,11,"Se preocupa de verdad por que aprendamos, pregunta si todos entendieron. Sus clases son súper dinámicas, nunca me aburrí. Al inicio parece estricto, luego entiendes su forma de enseñar.",7,POSITIVO,0.86,Base de Datos,Califica justo;Responde rápido;Explica muy bien
+200,6,11,"Es buena persona, aunque sus exámenes son bastante difíciles. Avanza muy rápido y no le importa si nadie le sigue el ritmo.",5,NEUTRAL,0.61,Base de Datos,Explica muy bien;Desorganizado
+201,4,14,"Sus clases son súper dinámicas, nunca me aburrí. Volvería a llevar un curso con ella.",8,POSITIVO,0.77,Base de Datos,Muy recomendado;Explica muy bien;Se preocupa por sus alumnos
+202,10,25,"No acepta sugerencias de los alumnos para mejorar la clase. Explica todo muy enredado, terminé aprendiendo con videos de YouTube. Me costó mucho aprobar Física 1 así.",4,NEGATIVO,0.75,Física 1,Clases aburridas;No responde mensajes
+203,7,28,"La profe explica muy bien, se nota que domina el tema. La recomiendo full, de lo mejor que he tenido en la UPC. 100% recomendada.",9,POSITIVO,0.87,Redes y Comunicaciones,Resuelve dudas;Exigente pero justo;Muy recomendado
+204,6,14,"Explica bien la teoría, pero los ejercicios casi no los practica. Sus clases son ordenadas y siempre sube el material a tiempo. Se puede llevar.",6,POSITIVO,0.52,Base de Datos,Paciente
+205,20,5,"Es exigente pero justo, aprendí bastante. Normal, cumple con el sílabo pero sin nada especial. Gracias a él aprobé Cálculo 2 sin problemas.",7,POSITIVO,0.94,Cálculo 2,Se preocupa por sus alumnos;Es puntual
+206,20,26,"Siempre responde las dudas, incluso fuera de clase por el aula virtual. Volvería a llevar un curso con ella.",10,POSITIVO,0.83,Física 1,Paciente;Exigente pero justo;Tolerante
+207,8,21,"Sabe mucho, pero le cuesta explicar a los que van más lento. No responde los mensajes del aula virtual, te deja en visto días. Se puede llevar.",5,NEGATIVO,0.48,Matemática Discreta,Se preocupa por sus alumnos;Califica duro
+208,6,1,"Es muy paciente, te explica las veces que sea necesario. Hace que un curso pesado se sienta llevadero. Volvería a llevar un curso con ella.",10,POSITIVO,0.78,Cálculo 1,Muy recomendado;Paciente
+209,15,17,"Las clases están bien, pero a veces llega un poco tarde. Depende de cómo aprendas tú.",6,POSITIVO,0.57,Base de Datos,
+210,8,13,"Es muy desorganizado, cambia las fechas de las entregas a cada rato. Me costó mucho aprobar Base de Datos así.",3,NEGATIVO,0.81,Base de Datos,Desorganizado;Deja mucha tarea
+211,7,30,"La profe explica muy bien, se nota que domina el tema. Normal, cumple con el sílabo pero sin nada especial. Para Redes y Comunicaciones es de lo mejor.",8,POSITIVO,0.84,Redes y Comunicaciones,Muy recomendado;Buen material de clase
+212,8,25,"Sabe mucho, pero le cuesta explicar a los que van más lento. Se puede llevar.",6,POSITIVO,0.56,Física 1,
+213,3,19,"Explica bien la teoría, pero los ejercicios casi no los practica. No es malo, pero hay mejores opciones para Matemática Discreta.",6,POSITIVO,0.63,Matemática Discreta,
+214,3,11,"Te motiva a investigar más allá de lo que entra en el examen. Organiza bien el curso desde la primera semana, todo claro. Es buena persona, aunque sus exámenes son bastante difíciles. Si llevas Base de Datos con él, vas a aprender de verdad.",8,POSITIVO,0.91,Base de Datos,
+215,16,15,"Sus diapositivas y ejercicios resueltos me salvaron para el parcial. Muy buena onda, pero sin dejar de enseñar en serio. Si llevas Matemática Discreta con él, vas a aprender de verdad.",8,POSITIVO,0.76,Matemática Discreta,Exigente pero justo;Muy recomendado
+216,18,21,"El curso es pesado y el profe no lo hace más fácil, pero tampoco es malo. Tiene mucha paciencia con los que nos cuesta el curso. Se puede llevar.",6,POSITIVO,0.62,Matemática Discreta,Domina el tema;Deja mucha tarea
+217,11,8,"Me ayudó a entender temas que en el colegio nunca capté. Si llevas Algoritmos con ella, vas a aprender de verdad.",7,POSITIVO,0.87,Algoritmos,Muy recomendado;Paciente;Explica muy bien
+218,4,28,"Organiza bien el curso desde la primera semana, todo claro. Siempre responde las dudas, incluso fuera de clase por el aula virtual. Ojalá dicte más cursos.",10,POSITIVO,0.76,Redes y Comunicaciones,Domina el tema;Responde rápido;Exigente pero justo
+219,6,25,"El curso es pesado y el profe no lo hace más fácil, pero tampoco es malo. Sus criterios de evaluación no son claros. Igual se aprueba si te organizas.",5,NEGATIVO,0.57,Física 1,Exigente pero justo;No responde mensajes
+220,4,10,"Muy buena onda, pero sin dejar de enseñar en serio. La profe explica muy bien, se nota que domina el tema. 100% recomendada.",8,POSITIVO,0.83,Algoritmos,Buen material de clase;Explica muy bien;Clases dinámicas
+221,2,3,"Al inicio parece estricta, luego entiendes su forma de enseñar.",6,POSITIVO,0.46,Cálculo 1,Califica justo;Deja mucha tarea
+222,11,15,"Es buena persona, aunque sus exámenes son bastante difíciles. Sus diapositivas y ejercicios resueltos me salvaron para el parcial.",6,POSITIVO,0.63,Matemática Discreta,Resuelve dudas;Clases aburridas
+223,15,13,"Su material es bueno, pero las clases a veces se alargan demasiado. Tiene mucha paciencia con los que nos cuesta el curso.",6,POSITIVO,0.58,Base de Datos,Califica justo;Poco claro al explicar
+224,15,12,"Al inicio parece estricta, luego entiendes su forma de enseñar. Se puede llevar.",5,NEGATIVO,0.55,Base de Datos,
+225,12,18,"Llega puntual y aprovecha bien las dos horas de clase. Las clases están bien, pero a veces llega un poco tarde. Si llevas Matemática Discreta con ella, vas a aprender de verdad.",7,POSITIVO,0.97,Matemática Discreta,Muy recomendado;Buen material de clase;Resuelve dudas
+226,6,24,"Las clases están bien, pero a veces llega un poco tarde. Pone trabajos grupales enormes con muy poco tiempo.",5,NEGATIVO,0.47,Física 1,Paciente;No responde mensajes
+227,2,1,"Sus explicaciones en la pizarra son clarísimas. Muy buena onda, pero sin dejar de enseñar en serio. Normal, cumple con el sílabo pero sin nada especial. 100% recomendada.",8,POSITIVO,0.77,Cálculo 1,
+228,1,9,"Al inicio parece estricto, luego entiendes su forma de enseñar. Igual se aprueba si te organizas.",6,POSITIVO,0.53,Algoritmos,Responde rápido;Deja mucha tarea
+229,1,10,"Muy buena onda, pero sin dejar de enseñar en serio.",8,POSITIVO,0.82,Algoritmos,Califica justo;Explica muy bien;Se preocupa por sus alumnos
+230,11,11,"Normal, cumple con el sílabo pero sin nada especial. Hace que un curso pesado se sienta llevadero. No es malo, pero hay mejores opciones para Base de Datos.",6,POSITIVO,0.52,Base de Datos,Resuelve dudas;Desorganizado
+231,3,5,"Al inicio parece estricto, luego entiendes su forma de enseñar. Es exigente pero justo, aprendí bastante.",6,POSITIVO,0.57,Cálculo 2,Califica justo;Poco claro al explicar
+232,20,23,"Explica bien la teoría, pero los ejercicios casi no los practica. Explica con ejemplos de la vida real y así todo se entiende mejor. Se puede llevar.",6,POSITIVO,0.57,Física 1,Tolerante;Llega tarde
+233,15,24,Cuando le preguntas algo responde de mala gana. Avanza muy rápido y no le importa si nadie le sigue el ritmo. No lo recomendaría para Física 1.,4,NEGATIVO,0.97,Física 1,Deja mucha tarea;Clases aburridas;No responde mensajes
+234,10,5,"Responde los correos rápido, eso se agradece un montón. Sus explicaciones en la pizarra son clarísimas.",8,POSITIVO,0.90,Cálculo 2,Exigente pero justo
+235,18,5,"Pone trabajos grupales enormes con muy poco tiempo. No responde los mensajes del aula virtual, te deja en visto días.",4,NEGATIVO,0.80,Cálculo 2,Poco claro al explicar;Desorganizado
+236,1,17,"Las clases están bien, pero a veces llega un poco tarde. Cuando le preguntas algo responde de mala gana. Igual se aprueba si te organizas.",5,NEGATIVO,0.51,Base de Datos,
+237,4,17,"Las clases están bien, pero a veces llega un poco tarde. Te motiva a investigar más allá de lo que entra en el examen. Depende de cómo aprendas tú.",6,POSITIVO,0.63,Base de Datos,Domina el tema;Clases aburridas
+238,11,15,Tiene mucha paciencia con los que nos cuesta el curso.,8,POSITIVO,0.92,Matemática Discreta,Exigente pero justo
+239,11,26,"Da retroalimentación de los trabajos, sabes exactamente en qué fallaste. Volvería a llevar un curso con ella.",9,POSITIVO,0.80,Física 1,Explica muy bien;Califica justo;Clases dinámicas
+240,12,1,"Es tolerante cuando tienes algún problema y le avisas a tiempo. Sus clases son súper dinámicas, nunca me aburrí. El curso es pesado y la profe no lo hace más fácil, pero tampoco es malo.",8,POSITIVO,0.80,Cálculo 1,Es puntual;Domina el tema;Buen material de clase
+241,5,3,"Fomenta la participación y no hace sentir mal a nadie por equivocarse. La profe explica muy bien, se nota que domina el tema.",9,POSITIVO,0.83,Cálculo 1,Domina el tema;Clases dinámicas
+242,2,5,"El curso es pesado y el profe no lo hace más fácil, pero tampoco es malo. Califica justo, si estudias te va bien. Igual se aprueba si te organizas.",6,POSITIVO,0.50,Cálculo 2,
+243,11,4,"Califica justo, si estudias te va bien. Sus clases son ordenadas y siempre sube el material a tiempo. Volvería a llevar un curso con ella.",8,POSITIVO,0.97,Cálculo 1,Muy recomendado;Clases dinámicas;Exigente pero justo
+244,8,10,"Organiza bien el curso desde la primera semana, todo claro. Deja prácticas parecidas al examen, así uno llega preparado. Si llevas Algoritmos con ella, vas a aprender de verdad.",9,POSITIVO,0.77,Algoritmos,Explica muy bien;Es puntual;Muy recomendado
+245,6,8,"Tiene mucha paciencia con los que nos cuesta el curso. Fomenta la participación y no hace sentir mal a nadie por equivocarse. Si llevas Algoritmos con ella, vas a aprender de verdad.",10,POSITIVO,0.79,Algoritmos,
+246,18,26,"Su material es bueno, pero las clases a veces se alargan demasiado. Se puede llevar.",5,NEGATIVO,0.46,Física 1,Resuelve dudas;No responde mensajes
+247,4,18,"La profe explica muy bien, se nota que domina el tema. Sus diapositivas y ejercicios resueltos me salvaron para el parcial.",9,POSITIVO,0.96,Matemática Discreta,
+248,6,4,"Responde los correos rápido, eso se agradece un montón. Sus clases son súper dinámicas, nunca me aburrí. Si llevas Cálculo 1 con ella, vas a aprender de verdad.",7,POSITIVO,0.96,Cálculo 1,
+249,20,4,"Explica bien la teoría, pero los ejercicios casi no los practica. Igual se aprueba si te organizas.",6,POSITIVO,0.60,Cálculo 1,Paciente;Califica duro
+250,13,2,Explica con ejemplos de la vida real y así todo se entiende mejor. Ojalá dicte más cursos.,10,POSITIVO,0.77,Cálculo 1,Califica justo;Resuelve dudas
+251,6,15,"Responde dudas, aunque a veces tarda un poco. No responde los mensajes del aula virtual, te deja en visto días. Depende de cómo aprendas tú.",5,NEGATIVO,0.67,Matemática Discreta,Responde rápido;Poco claro al explicar
+252,12,26,"Sus diapositivas y ejercicios resueltos me salvaron para el parcial. Deja prácticas parecidas al examen, así uno llega preparado.",7,POSITIVO,0.91,Física 1,Explica muy bien;Paciente;Es puntual
+253,6,13,"No explica bien, solo lee las diapositivas. Cuando le preguntas algo responde de mala gana. No lo recomendaría para Base de Datos.",4,NEGATIVO,0.81,Base de Datos,Deja mucha tarea;Clases aburridas
+254,5,26,"Es muy paciente, te explica las veces que sea necesario. Se preocupa de verdad por que aprendamos, pregunta si todos entendieron. Para Física 1 es de lo mejor.",10,POSITIVO,0.84,Física 1,
+255,1,18,Te motiva a investigar más allá de lo que entra en el examen. Gracias a ella aprobé Matemática Discreta sin problemas.,10,POSITIVO,0.82,Matemática Discreta,Muy recomendado;Exigente pero justo;Tolerante
+256,9,4,"Sus diapositivas y ejercicios resueltos me salvaron para el parcial. La recomiendo full, de lo mejor que he tenido en la UPC. Para Cálculo 1 es de lo mejor.",10,POSITIVO,0.84,Cálculo 1,Clases dinámicas;Exigente pero justo
+257,13,13,"No explica bien, solo lee las diapositivas. Cuando le preguntas algo responde de mala gana. Me costó mucho aprobar Base de Datos así.",4,NEGATIVO,0.93,Base de Datos,
+258,16,27,"El profe explica muy bien, se nota que domina el tema. Fomenta la participación y no hace sentir mal a nadie por equivocarse. Volvería a llevar un curso con él.",10,POSITIVO,0.86,Física 1,Exigente pero justo
+259,1,24,"Califica algo duro, aunque se le entiende cuando explica. No es mala, pero hay mejores opciones para Física 1.",5,NEGATIVO,0.51,Física 1,Resuelve dudas;Deja mucha tarea
+260,9,9,"Es buena persona, aunque sus exámenes son bastante difíciles. Sus explicaciones en la pizarra son clarísimas. No es malo, pero hay mejores opciones para Algoritmos.",6,POSITIVO,0.63,Algoritmos,Domina el tema;No responde mensajes
+261,16,14,"Es muy paciente, te explica las veces que sea necesario. Me ayudó a entender temas que en el colegio nunca capté. Si llevas Base de Datos con ella, vas a aprender de verdad.",7,POSITIVO,0.80,Base de Datos,
+262,17,8,"Sus clases son ordenadas y siempre sube el material a tiempo. Hace que un curso pesado se sienta llevadero. Si llevas Algoritmos con ella, vas a aprender de verdad.",8,POSITIVO,0.88,Algoritmos,Responde rápido;Exigente pero justo;Paciente
+263,10,19,"El profe explica muy bien, se nota que domina el tema. Es muy paciente, te explica las veces que sea necesario. Volvería a llevar un curso con él.",7,POSITIVO,0.85,Matemática Discreta,Exigente pero justo
+264,12,13,Es exigente; si no estudias desde el inicio te complicas. Igual se aprueba si te organizas.,6,POSITIVO,0.56,Base de Datos,Buen material de clase;No responde mensajes
+265,20,2,"Deja prácticas parecidas al examen, así uno llega preparado. El profe explica muy bien, se nota que domina el tema. Sabe mucho, pero le cuesta explicar a los que van más lento. Si llevas Cálculo 1 con él, vas a aprender de verdad.",7,POSITIVO,0.90,Cálculo 1,Es puntual
+266,12,3,"Las clases están bien, pero a veces llega un poco tarde. Sus clases son ordenadas y siempre sube el material a tiempo. Depende de cómo aprendas tú.",6,POSITIVO,0.54,Cálculo 1,Muy recomendado;Poco claro al explicar
+267,20,6,Me ayudó a entender temas que en el colegio nunca capté.,10,POSITIVO,0.85,Algoritmos,Clases dinámicas;Explica muy bien;Paciente
+268,11,3,"Muy buena onda, pero sin dejar de enseñar en serio. Tiene mucha paciencia con los que nos cuesta el curso. Su material es bueno, pero las clases a veces se alargan demasiado. Gracias a ella aprobé Cálculo 1 sin problemas.",7,POSITIVO,0.79,Cálculo 1,Explica muy bien;Domina el tema;Tolerante
+269,7,22,"Siempre responde las dudas, incluso fuera de clase por el aula virtual. Explica con ejemplos de la vida real y así todo se entiende mejor. Volvería a llevar un curso con ella.",10,POSITIVO,0.81,Matemática Discreta,Buen material de clase;Tolerante;Responde rápido
+270,17,17,"Deja demasiada tarea para un curso de pocos créditos. Si puedes elegir otro horario de Base de Datos, mejor.",2,NEGATIVO,0.86,Base de Datos,Llega tarde
+271,11,25,Los exámenes no tienen nada que ver con lo que enseña en clase. No acepta sugerencias de los alumnos para mejorar la clase. Me costó mucho aprobar Física 1 así.,3,NEGATIVO,0.94,Física 1,No responde mensajes;Deja mucha tarea;Califica duro
+272,8,17,"Es buena persona, aunque sus exámenes son bastante difíciles. No es malo, pero hay mejores opciones para Base de Datos.",6,NEUTRAL,0.52,Base de Datos,Explica muy bien;No responde mensajes
+273,20,29,Califica muy duro y no explica por qué te baja puntos. No lo recomendaría para Redes y Comunicaciones.,3,NEGATIVO,0.79,Redes y Comunicaciones,Clases aburridas;Llega tarde
+274,4,27,"Sus diapositivas y ejercicios resueltos me salvaron para el parcial. Se preocupa de verdad por que aprendamos, pregunta si todos entendieron.",9,POSITIVO,0.74,Física 1,Explica muy bien;Paciente;Exigente pero justo
+275,14,10,"La recomiendo full, de lo mejor que he tenido en la UPC. Tiene mucha paciencia con los que nos cuesta el curso. Volvería a llevar un curso con ella.",8,POSITIVO,0.91,Algoritmos,Paciente;Exigente pero justo;Califica justo
+276,3,24,"El curso es pesado y la profe no lo hace más fácil, pero tampoco es malo. No es mala, pero hay mejores opciones para Física 1.",6,POSITIVO,0.50,Física 1,Responde rápido
+277,8,7,"Llega tarde casi todas las clases y luego se queda sin tiempo para el tema. Pone trabajos grupales enormes con muy poco tiempo. Si puedes elegir otro horario de Algoritmos, mejor.",4,NEGATIVO,0.74,Algoritmos,
+278,6,20,Hace que un curso pesado se sienta llevadero. Tiene mucha paciencia con los que nos cuesta el curso. Ojalá dicte más cursos.,10,POSITIVO,0.94,Matemática Discreta,Resuelve dudas;Exigente pero justo
+279,7,12,Sus clases son ordenadas y siempre sube el material a tiempo. Volvería a llevar un curso con ella.,10,POSITIVO,0.81,Base de Datos,Clases dinámicas
+280,11,3,"Explica con ejemplos de la vida real y así todo se entiende mejor. Organiza bien el curso desde la primera semana, todo claro. Gracias a ella aprobé Cálculo 1 sin problemas.",7,POSITIVO,0.92,Cálculo 1,Tolerante;Buen material de clase
+281,1,2,Te motiva a investigar más allá de lo que entra en el examen.,9,POSITIVO,0.87,Cálculo 1,Resuelve dudas;Tolerante
+282,11,23,"Responde dudas, aunque a veces tarda un poco. Igual se aprueba si te organizas.",5,NEGATIVO,0.48,Física 1,Es puntual;Deja mucha tarea
+283,11,20,"Es exigente pero justo, aprendí bastante. Es tolerante cuando tienes algún problema y le avisas a tiempo.",9,POSITIVO,0.92,Matemática Discreta,Explica muy bien;Paciente
+284,15,27,"Da retroalimentación de los trabajos, sabes exactamente en qué fallaste. Hace que un curso pesado se sienta llevadero. 100% recomendado.",7,POSITIVO,0.75,Física 1,Buen material de clase;Tolerante;Resuelve dudas
+285,8,12,Me ayudó a entender temas que en el colegio nunca capté. Ojalá dicte más cursos.,8,POSITIVO,0.88,Base de Datos,Domina el tema;Muy recomendado;Explica muy bien
+286,12,17,"Sabe mucho, pero le cuesta explicar a los que van más lento. No es malo, pero hay mejores opciones para Base de Datos.",5,NEGATIVO,0.51,Base de Datos,Resuelve dudas;No responde mensajes
+287,9,2,"Califica justo, si estudias te va bien. Explica con ejemplos de la vida real y así todo se entiende mejor. 100% recomendado.",9,POSITIVO,0.84,Cálculo 1,
+288,2,10,Sus diapositivas y ejercicios resueltos me salvaron para el parcial. Sus clases son ordenadas y siempre sube el material a tiempo. Ojalá dicte más cursos.,9,POSITIVO,0.94,Algoritmos,Es puntual;Responde rápido;Resuelve dudas
+289,15,22,Te motiva a investigar más allá de lo que entra en el examen. Ojalá dicte más cursos.,7,POSITIVO,0.85,Matemática Discreta,Buen material de clase;Exigente pero justo
+290,2,29,Los exámenes no tienen nada que ver con lo que enseña en clase. Ojalá mejore para los siguientes ciclos.,1,NEGATIVO,0.79,Redes y Comunicaciones,Deja mucha tarea
+291,16,1,"Te motiva a investigar más allá de lo que entra en el examen. Hace que un curso pesado se sienta llevadero. Si llevas Cálculo 1 con ella, vas a aprender de verdad.",10,POSITIVO,0.79,Cálculo 1,Domina el tema;Resuelve dudas;Es puntual
+292,8,5,"Organiza bien el curso desde la primera semana, todo claro. Es tolerante cuando tienes algún problema y le avisas a tiempo. Ojalá dicte más cursos.",8,POSITIVO,0.87,Cálculo 2,Califica justo;Exigente pero justo
+293,9,10,"La recomiendo full, de lo mejor que he tenido en la UPC. Deja prácticas parecidas al examen, así uno llega preparado. Gracias a ella aprobé Algoritmos sin problemas.",10,POSITIVO,0.87,Algoritmos,Paciente;Resuelve dudas;Muy recomendado
+294,12,15,"Sabe mucho, pero le cuesta explicar a los que van más lento. Responde los correos rápido, eso se agradece un montón. Igual se aprueba si te organizas.",6,POSITIVO,0.57,Matemática Discreta,Clases dinámicas;Clases aburridas
+295,5,2,"Es exigente pero justo, aprendí bastante. Sus diapositivas y ejercicios resueltos me salvaron para el parcial. 100% recomendado.",10,POSITIVO,0.85,Cálculo 1,Se preocupa por sus alumnos
+296,12,27,"Deja prácticas parecidas al examen, así uno llega preparado. Fomenta la participación y no hace sentir mal a nadie por equivocarse. Para Física 1 es de lo mejor.",7,POSITIVO,0.95,Física 1,Muy recomendado
+297,3,7,Sus criterios de evaluación no son claros. Me costó mucho aprobar Algoritmos así.,4,NEGATIVO,0.75,Algoritmos,Llega tarde;No responde mensajes;Poco claro al explicar
+298,11,17,"Es buena persona, aunque sus exámenes son bastante difíciles. Se puede llevar.",6,POSITIVO,0.56,Base de Datos,Clases dinámicas;Califica duro
+299,5,16,"Sus clases son súper dinámicas, nunca me aburrí. Califica justo, si estudias te va bien.",10,POSITIVO,0.92,Matemática Discreta,Es puntual;Buen material de clase
+300,15,23,"Es muy paciente, te explica las veces que sea necesario. Normal, cumple con el sílabo pero sin nada especial. Si llevas Física 1 con él, vas a aprender de verdad.",7,POSITIVO,0.90,Física 1,
+301,5,29,No acepta sugerencias de los alumnos para mejorar la clase. Cuando le preguntas algo responde de mala gana.,3,NEGATIVO,0.76,Redes y Comunicaciones,Califica duro;Poco claro al explicar;No responde mensajes
+302,14,6,"Lo recomiendo full, de lo mejor que he tenido en la UPC. Ojalá dicte más cursos.",8,POSITIVO,0.79,Algoritmos,Tolerante
+303,3,21,Deja demasiada tarea para un curso de pocos créditos. Llega tarde casi todas las clases y luego se queda sin tiempo para el tema. No lo recomendaría para Matemática Discreta.,4,NEGATIVO,0.81,Matemática Discreta,Llega tarde;Deja mucha tarea;Desorganizado
+304,3,1,"Al inicio parece estricta, luego entiendes su forma de enseñar. Igual se aprueba si te organizas.",6,POSITIVO,0.53,Cálculo 1,Buen material de clase;Deja mucha tarea
+305,4,2,"Es tolerante cuando tienes algún problema y le avisas a tiempo. Es muy paciente, te explica las veces que sea necesario. Gracias a él aprobé Cálculo 1 sin problemas.",7,POSITIVO,0.81,Cálculo 1,Califica justo;Clases dinámicas
+306,7,1,"Deja prácticas parecidas al examen, así uno llega preparado. Sus diapositivas y ejercicios resueltos me salvaron para el parcial. 100% recomendada.",9,POSITIVO,0.90,Cálculo 1,Explica muy bien;Muy recomendado;Paciente
+307,11,22,"Fomenta la participación y no hace sentir mal a nadie por equivocarse. Muy buena onda, pero sin dejar de enseñar en serio. Ojalá dicte más cursos.",8,POSITIVO,0.76,Matemática Discreta,Buen material de clase;Es puntual
+308,10,26,"Organiza bien el curso desde la primera semana, todo claro. La recomiendo full, de lo mejor que he tenido en la UPC. Las clases están bien, pero a veces llega un poco tarde. 100% recomendada.",8,POSITIVO,0.76,Física 1,
+309,14,27,"Califica algo duro, aunque se le entiende cuando explica. Siempre responde las dudas, incluso fuera de clase por el aula virtual.",6,POSITIVO,0.53,Física 1,Califica justo;Califica duro
+310,11,16,Sus explicaciones en la pizarra son clarísimas. Gracias a ella aprobé Matemática Discreta sin problemas.,9,POSITIVO,0.84,Matemática Discreta,Es puntual;Califica justo;Buen material de clase
+311,12,30,"La recomiendo full, de lo mejor que he tenido en la UPC. Si llevas Redes y Comunicaciones con ella, vas a aprender de verdad.",7,POSITIVO,0.88,Redes y Comunicaciones,
+312,3,9,"El profe explica muy bien, se nota que domina el tema. 100% recomendado.",8,POSITIVO,0.81,Algoritmos,
+313,7,9,"Se preocupa de verdad por que aprendamos, pregunta si todos entendieron. Sus diapositivas y ejercicios resueltos me salvaron para el parcial. Ojalá dicte más cursos.",8,POSITIVO,0.83,Algoritmos,Se preocupa por sus alumnos;Responde rápido;Paciente
+314,4,8,Llega puntual y aprovecha bien las dos horas de clase. Sus explicaciones en la pizarra son clarísimas. Gracias a ella aprobé Algoritmos sin problemas.,8,POSITIVO,0.81,Algoritmos,Explica muy bien;Exigente pero justo
+315,13,30,Sus explicaciones en la pizarra son clarísimas. Hace que un curso pesado se sienta llevadero. 100% recomendada.,9,POSITIVO,0.94,Redes y Comunicaciones,Tolerante;Resuelve dudas;Responde rápido
+316,4,19,"Responde dudas, aunque a veces tarda un poco. Lo recomiendo full, de lo mejor que he tenido en la UPC. Depende de cómo aprendas tú.",6,POSITIVO,0.57,Matemática Discreta,Exigente pero justo
+317,18,17,Te motiva a investigar más allá de lo que entra en el examen. 100% recomendado.,7,POSITIVO,0.92,Base de Datos,Es puntual
+318,20,20,"Sus diapositivas y ejercicios resueltos me salvaron para el parcial. Se preocupa de verdad por que aprendamos, pregunta si todos entendieron. Deja bastante tarea, pero sí ayuda a llegar preparado al final.",8,POSITIVO,0.78,Matemática Discreta,
+319,16,4,Sus clases son ordenadas y siempre sube el material a tiempo. Volvería a llevar un curso con ella.,9,POSITIVO,0.87,Cálculo 1,Muy recomendado
+320,10,12,"Es muy paciente, te explica las veces que sea necesario. Califica algo duro, aunque se le entiende cuando explica. Si llevas Base de Datos con ella, vas a aprender de verdad.",8,POSITIVO,0.78,Base de Datos,
+321,13,27,"Responde los correos rápido, eso se agradece un montón. Te motiva a investigar más allá de lo que entra en el examen. 100% recomendado.",8,POSITIVO,0.81,Física 1,
+322,9,13,Avanza muy rápido y no le importa si nadie le sigue el ritmo. Los exámenes no tienen nada que ver con lo que enseña en clase. Ojalá mejore para los siguientes ciclos.,2,NEGATIVO,0.95,Base de Datos,
+323,12,21,"No responde los mensajes del aula virtual, te deja en visto días. No sube el material a tiempo y hay que estudiar por tu cuenta.",4,NEGATIVO,0.76,Matemática Discreta,
+324,1,20,"Califica justo, si estudias te va bien. Sus clases son súper dinámicas, nunca me aburrí. Para Matemática Discreta es de lo mejor.",9,POSITIVO,0.77,Matemática Discreta,
+325,13,16,"Da retroalimentación de los trabajos, sabes exactamente en qué fallaste. Responde los correos rápido, eso se agradece un montón. Gracias a ella aprobé Matemática Discreta sin problemas.",9,POSITIVO,0.86,Matemática Discreta,Es puntual;Responde rápido;Resuelve dudas
+326,3,25,"Sus criterios de evaluación no son claros. No responde los mensajes del aula virtual, te deja en visto días. Ojalá mejore para los siguientes ciclos.",3,NEGATIVO,0.86,Física 1,
+327,15,20,"Es exigente pero justo, aprendí bastante. Responde los correos rápido, eso se agradece un montón. Para Matemática Discreta es de lo mejor.",7,POSITIVO,0.76,Matemática Discreta,Se preocupa por sus alumnos
+328,17,28,"Muy buena onda, pero sin dejar de enseñar en serio. Tiene mucha paciencia con los que nos cuesta el curso. 100% recomendada.",9,POSITIVO,0.75,Redes y Comunicaciones,Buen material de clase;Responde rápido;Califica justo
+329,18,28,Es tolerante cuando tienes algún problema y le avisas a tiempo. Para Redes y Comunicaciones es de lo mejor.,10,POSITIVO,0.75,Redes y Comunicaciones,Explica muy bien;Paciente;Buen material de clase
+330,14,2,"Tiene mucha paciencia con los que nos cuesta el curso. Las clases están bien, pero a veces llega un poco tarde. 100% recomendado.",7,POSITIVO,0.98,Cálculo 1,Domina el tema
+331,1,8,"Es exigente pero justo, aprendí bastante. Su material es bueno, pero las clases a veces se alargan demasiado. 100% recomendada.",8,POSITIVO,0.76,Algoritmos,Explica muy bien
+332,5,9,"Muy buena onda, pero sin dejar de enseñar en serio. Califica justo, si estudias te va bien. Si llevas Algoritmos con él, vas a aprender de verdad.",7,POSITIVO,0.93,Algoritmos,Responde rápido;Clases dinámicas;Paciente
+333,16,7,Falta seguido y las clases de recuperación son a horas imposibles. Me costó mucho aprobar Algoritmos así.,2,NEGATIVO,0.96,Algoritmos,
+334,8,28,"Da retroalimentación de los trabajos, sabes exactamente en qué fallaste. Es buena persona, aunque sus exámenes son bastante difíciles. Gracias a ella aprobé Redes y Comunicaciones sin problemas.",8,POSITIVO,0.78,Redes y Comunicaciones,Domina el tema
+335,13,3,"Sabe mucho, pero le cuesta explicar a los que van más lento. No es mala, pero hay mejores opciones para Cálculo 1.",5,NEGATIVO,0.60,Cálculo 1,Se preocupa por sus alumnos;Desorganizado
+336,5,21,"Llega tarde casi todas las clases y luego se queda sin tiempo para el tema. Explica todo muy enredado, terminé aprendiendo con videos de YouTube. Ojalá mejore para los siguientes ciclos.",4,NEGATIVO,0.93,Matemática Discreta,Llega tarde;Deja mucha tarea
+337,13,15,"Muy buena onda, pero sin dejar de enseñar en serio. Es exigente pero justo, aprendí bastante.",7,POSITIVO,0.82,Matemática Discreta,Califica justo;Paciente;Domina el tema
+338,3,23,"Muy buena onda, pero sin dejar de enseñar en serio. Deja prácticas parecidas al examen, así uno llega preparado. Deja bastante tarea, pero sí ayuda a llegar preparado al final. Ojalá dicte más cursos.",8,POSITIVO,0.83,Física 1,
+339,17,2,"Normal, cumple con el sílabo pero sin nada especial. Llega puntual y aprovecha bien las dos horas de clase. Depende de cómo aprendas tú.",6,POSITIVO,0.63,Cálculo 1,Clases dinámicas;Clases aburridas
+340,19,25,"Sus diapositivas y ejercicios resueltos me salvaron para el parcial. Lo recomiendo full, de lo mejor que he tenido en la UPC. Si llevas Física 1 con él, vas a aprender de verdad.",9,POSITIVO,0.74,Física 1,Se preocupa por sus alumnos;Clases dinámicas
+341,3,3,"Responde dudas, aunque a veces tarda un poco. Se puede llevar.",6,POSITIVO,0.56,Cálculo 1,Resuelve dudas;Poco claro al explicar
+342,5,24,"Es buena persona, aunque sus exámenes son bastante difíciles. No es mala, pero hay mejores opciones para Física 1.",6,NEUTRAL,0.60,Física 1,Clases dinámicas
+343,7,18,"Las clases están bien, pero a veces llega un poco tarde. Siempre responde las dudas, incluso fuera de clase por el aula virtual. No es mala, pero hay mejores opciones para Matemática Discreta.",6,POSITIVO,0.67,Matemática Discreta,Es puntual;Poco claro al explicar
+344,8,6,"Deja prácticas parecidas al examen, así uno llega preparado. Es tolerante cuando tienes algún problema y le avisas a tiempo. Volvería a llevar un curso con él.",8,POSITIVO,0.92,Algoritmos,Resuelve dudas;Explica muy bien
+345,15,2,"Es muy paciente, te explica las veces que sea necesario. Sus diapositivas y ejercicios resueltos me salvaron para el parcial. Es buena persona, aunque sus exámenes son bastante difíciles. Para Cálculo 1 es de lo mejor.",7,POSITIVO,0.87,Cálculo 1,Se preocupa por sus alumnos;Resuelve dudas;Clases dinámicas
+346,14,6,"Explica con ejemplos de la vida real y así todo se entiende mejor. Es exigente pero justo, aprendí bastante. Volvería a llevar un curso con él.",8,POSITIVO,0.87,Algoritmos,Califica justo;Tolerante;Responde rápido
+347,7,7,"Normal, cumple con el sílabo pero sin nada especial. Sus clases son ordenadas y siempre sube el material a tiempo. No es malo, pero hay mejores opciones para Algoritmos.",6,POSITIVO,0.62,Algoritmos,Buen material de clase;Deja mucha tarea
+348,7,29,"Su material es bueno, pero las clases a veces se alargan demasiado. Llega tarde casi todas las clases y luego se queda sin tiempo para el tema. Se puede llevar.",5,NEGATIVO,0.50,Redes y Comunicaciones,Es puntual;Poco claro al explicar
+349,6,27,"Es exigente pero justo, aprendí bastante. Responde los correos rápido, eso se agradece un montón. Para Física 1 es de lo mejor.",9,POSITIVO,0.82,Física 1,Muy recomendado
+350,2,28,"Sus clases son súper dinámicas, nunca me aburrí. Te motiva a investigar más allá de lo que entra en el examen. 100% recomendada.",8,POSITIVO,0.75,Redes y Comunicaciones,Tolerante;Domina el tema;Responde rápido
+351,20,11,"Al inicio parece estricto, luego entiendes su forma de enseñar.",6,POSITIVO,0.59,Base de Datos,
+352,4,4,"La profe explica muy bien, se nota que domina el tema. Si llevas Cálculo 1 con ella, vas a aprender de verdad.",10,POSITIVO,0.95,Cálculo 1,Paciente;Buen material de clase
+353,12,28,"Organiza bien el curso desde la primera semana, todo claro. Es exigente pero justo, aprendí bastante. 100% recomendada.",8,POSITIVO,0.95,Redes y Comunicaciones,
+354,15,14,"Deja prácticas parecidas al examen, así uno llega preparado. Ojalá dicte más cursos.",8,POSITIVO,0.89,Base de Datos,
+355,6,17,"Tiene mucha paciencia con los que nos cuesta el curso. Es exigente pero justo, aprendí bastante. Para Base de Datos es de lo mejor.",7,POSITIVO,0.87,Base de Datos,Exigente pero justo
+356,12,16,"Sus clases son súper dinámicas, nunca me aburrí. Deja prácticas parecidas al examen, así uno llega preparado. Ojalá dicte más cursos.",7,POSITIVO,0.89,Matemática Discreta,Es puntual
+357,19,23,Te motiva a investigar más allá de lo que entra en el examen. Explica con ejemplos de la vida real y así todo se entiende mejor. Ojalá dicte más cursos.,9,POSITIVO,0.82,Física 1,Se preocupa por sus alumnos;Tolerante;Resuelve dudas
+358,15,3,"Normal, cumple con el sílabo pero sin nada especial. Las notas las sube tardísimo, no sabes cómo vas en el curso. Se puede llevar.",5,NEGATIVO,0.65,Cálculo 1,Exigente pero justo;No responde mensajes
+359,12,28,Te motiva a investigar más allá de lo que entra en el examen.,7,POSITIVO,0.76,Redes y Comunicaciones,Clases dinámicas;Paciente;Buen material de clase
+360,20,11,"No responde los mensajes del aula virtual, te deja en visto días. Los exámenes no tienen nada que ver con lo que enseña en clase. No lo recomendaría para Base de Datos.",4,NEGATIVO,0.74,Base de Datos,Clases aburridas;Califica duro
+361,20,13,Los exámenes no tienen nada que ver con lo que enseña en clase. Me costó mucho aprobar Base de Datos así.,2,NEGATIVO,0.97,Base de Datos,Clases aburridas
+362,15,22,"Sus diapositivas y ejercicios resueltos me salvaron para el parcial. Si llevas Matemática Discreta con ella, vas a aprender de verdad.",8,POSITIVO,0.96,Matemática Discreta,Se preocupa por sus alumnos;Paciente
+363,16,9,Llega puntual y aprovecha bien las dos horas de clase. Para Algoritmos es de lo mejor.,10,POSITIVO,0.77,Algoritmos,Paciente
+364,20,30,Hace que un curso pesado se sienta llevadero. 100% recomendada.,8,POSITIVO,0.93,Redes y Comunicaciones,Domina el tema;Muy recomendado;Tolerante
+365,1,11,"El curso es pesado y el profe no lo hace más fácil, pero tampoco es malo. Depende de cómo aprendas tú.",5,NEGATIVO,0.66,Base de Datos,
+366,4,6,"Es muy paciente, te explica las veces que sea necesario. Lo recomiendo full, de lo mejor que he tenido en la UPC. Para Algoritmos es de lo mejor.",10,POSITIVO,0.77,Algoritmos,
+367,11,14,"Sus clases son súper dinámicas, nunca me aburrí. Ojalá dicte más cursos.",8,POSITIVO,0.95,Base de Datos,Es puntual
+368,9,22,"La recomiendo full, de lo mejor que he tenido en la UPC. Sus explicaciones en la pizarra son clarísimas. Las clases están bien, pero a veces llega un poco tarde. Volvería a llevar un curso con ella.",7,POSITIVO,0.89,Matemática Discreta,Resuelve dudas;Paciente;Domina el tema
+369,13,10,"Me ayudó a entender temas que en el colegio nunca capté. Siempre responde las dudas, incluso fuera de clase por el aula virtual. Ojalá dicte más cursos.",10,POSITIVO,0.92,Algoritmos,
+370,12,7,No sube el material a tiempo y hay que estudiar por tu cuenta. Me costó mucho aprobar Algoritmos así.,1,NEGATIVO,0.75,Algoritmos,
+371,11,5,"Las clases están bien, pero a veces llega un poco tarde.",5,NEGATIVO,0.59,Cálculo 2,Paciente;Llega tarde
+372,1,5,"Califica justo, si estudias te va bien. Deja prácticas parecidas al examen, así uno llega preparado. Sabe mucho, pero le cuesta explicar a los que van más lento. Ojalá dicte más cursos.",7,POSITIVO,0.79,Cálculo 2,Es puntual;Muy recomendado
+373,13,12,"Sabe mucho, pero le cuesta explicar a los que van más lento. No es mala, pero hay mejores opciones para Base de Datos.",6,POSITIVO,0.66,Base de Datos,Buen material de clase
+374,13,9,"Muy buena onda, pero sin dejar de enseñar en serio. Para Algoritmos es de lo mejor.",8,POSITIVO,0.95,Algoritmos,
+375,10,22,"Es tolerante cuando tienes algún problema y le avisas a tiempo. Se preocupa de verdad por que aprendamos, pregunta si todos entendieron. Sabe mucho, pero le cuesta explicar a los que van más lento. Volvería a llevar un curso con ella.",8,POSITIVO,0.92,Matemática Discreta,
+376,4,9,Te motiva a investigar más allá de lo que entra en el examen. Volvería a llevar un curso con él.,7,POSITIVO,0.97,Algoritmos,Responde rápido;Paciente
+377,6,22,Sus clases son ordenadas y siempre sube el material a tiempo. Tiene mucha paciencia con los que nos cuesta el curso. Ojalá dicte más cursos.,10,POSITIVO,0.96,Matemática Discreta,Tolerante;Se preocupa por sus alumnos
+378,9,18,"Explica bien la teoría, pero los ejercicios casi no los practica. Se puede llevar.",6,POSITIVO,0.64,Matemática Discreta,Exigente pero justo;Clases aburridas
+379,14,23,"Deja prácticas parecidas al examen, así uno llega preparado. Gracias a él aprobé Física 1 sin problemas.",9,POSITIVO,0.80,Física 1,Buen material de clase
+380,15,9,"Responde los correos rápido, eso se agradece un montón. Es tolerante cuando tienes algún problema y le avisas a tiempo. El curso es pesado y el profe no lo hace más fácil, pero tampoco es malo. Para Algoritmos es de lo mejor.",8,POSITIVO,0.91,Algoritmos,Es puntual;Se preocupa por sus alumnos
+381,1,5,"Cuando le preguntas algo responde de mala gana. Sus clases son muy aburridas, cuesta mantenerse atento. Me costó mucho aprobar Cálculo 2 así.",4,NEGATIVO,0.88,Cálculo 2,Llega tarde;Deja mucha tarea
+382,18,22,"Califica justo, si estudias te va bien. Si llevas Matemática Discreta con ella, vas a aprender de verdad.",8,POSITIVO,0.76,Matemática Discreta,
+383,19,19,"Sabe mucho, pero le cuesta explicar a los que van más lento. Responde los correos rápido, eso se agradece un montón.",6,POSITIVO,0.47,Matemática Discreta,Buen material de clase
+384,5,23,"Siempre responde las dudas, incluso fuera de clase por el aula virtual. Volvería a llevar un curso con él.",9,POSITIVO,0.75,Física 1,Califica justo;Explica muy bien;Resuelve dudas
+385,2,13,"Es buena persona, aunque sus exámenes son bastante difíciles. Igual se aprueba si te organizas.",5,NEGATIVO,0.50,Base de Datos,Clases dinámicas;Clases aburridas
+386,17,25,Fomenta la participación y no hace sentir mal a nadie por equivocarse. Sus explicaciones en la pizarra son clarísimas.,9,POSITIVO,0.86,Física 1,Exigente pero justo;Paciente
+387,13,22,"Sabe mucho, pero le cuesta explicar a los que van más lento. Depende de cómo aprendas tú.",6,POSITIVO,0.60,Matemática Discreta,Clases dinámicas
+388,8,9,Me ayudó a entender temas que en el colegio nunca capté. Gracias a él aprobé Algoritmos sin problemas.,7,POSITIVO,0.80,Algoritmos,Responde rápido;Resuelve dudas
+389,19,16,"Sus clases son ordenadas y siempre sube el material a tiempo. Muy buena onda, pero sin dejar de enseñar en serio.",10,POSITIVO,0.95,Matemática Discreta,Buen material de clase
+390,14,5,No acepta sugerencias de los alumnos para mejorar la clase. Sus criterios de evaluación no son claros. Me costó mucho aprobar Cálculo 2 así.,2,NEGATIVO,0.87,Cálculo 2,Clases aburridas;Califica duro
+391,1,13,"Las clases están bien, pero a veces llega un poco tarde.",5,NEGATIVO,0.57,Base de Datos,Domina el tema;Clases aburridas
+392,7,14,"Su material es bueno, pero las clases a veces se alargan demasiado. Se puede llevar.",5,NEGATIVO,0.59,Base de Datos,
+393,16,3,"Llega puntual y aprovecha bien las dos horas de clase. Es exigente pero justo, aprendí bastante. Ojalá dicte más cursos.",8,POSITIVO,0.94,Cálculo 1,Muy recomendado;Domina el tema
+394,14,15,"El curso es pesado y el profe no lo hace más fácil, pero tampoco es malo. Igual se aprueba si te organizas.",5,NEUTRAL,0.52,Matemática Discreta,Responde rápido;Clases aburridas
+395,7,27,Fomenta la participación y no hace sentir mal a nadie por equivocarse. Explica con ejemplos de la vida real y así todo se entiende mejor.,10,POSITIVO,0.93,Física 1,Responde rápido;Exigente pero justo
+396,5,17,"Las notas las sube tardísimo, no sabes cómo vas en el curso. Avanza muy rápido y no le importa si nadie le sigue el ritmo.",3,NEGATIVO,0.75,Base de Datos,Deja mucha tarea;Llega tarde;Poco claro al explicar
+397,3,13,"No sube el material a tiempo y hay que estudiar por tu cuenta. Explica todo muy enredado, terminé aprendiendo con videos de YouTube. Me costó mucho aprobar Base de Datos así.",2,NEGATIVO,0.97,Base de Datos,
+398,9,25,"El curso es pesado y el profe no lo hace más fácil, pero tampoco es malo. Depende de cómo aprendas tú.",6,POSITIVO,0.61,Física 1,Exigente pero justo;Califica duro
+399,18,19,"Es exigente; si no estudias desde el inicio te complicas. Sus clases son súper dinámicas, nunca me aburrí. Depende de cómo aprendas tú.",6,POSITIVO,0.64,Matemática Discreta,Califica justo;Poco claro al explicar
+400,5,25,Falta seguido y las clases de recuperación son a horas imposibles. Me costó mucho aprobar Física 1 así.,1,NEGATIVO,0.74,Física 1,Desorganizado;Llega tarde;No responde mensajes
+401,9,20,Sus diapositivas y ejercicios resueltos me salvaron para el parcial. Sus explicaciones en la pizarra son clarísimas.,7,POSITIVO,0.77,Matemática Discreta,Califica justo;Tolerante;Es puntual
+402,13,18,"Deja prácticas parecidas al examen, así uno llega preparado. Es tolerante cuando tienes algún problema y le avisas a tiempo. Responde dudas, aunque a veces tarda un poco. 100% recomendada.",8,POSITIVO,0.93,Matemática Discreta,Califica justo
+403,9,5,"Califica justo, si estudias te va bien. Sus explicaciones en la pizarra son clarísimas. Volvería a llevar un curso con él.",7,POSITIVO,0.92,Cálculo 2,Domina el tema
+404,8,18,No acepta sugerencias de los alumnos para mejorar la clase. Me costó mucho aprobar Matemática Discreta así.,4,NEGATIVO,0.82,Matemática Discreta,Clases aburridas;Llega tarde
+405,18,13,Falta seguido y las clases de recuperación son a horas imposibles. Deja demasiada tarea para un curso de pocos créditos. Me costó mucho aprobar Base de Datos así.,4,NEGATIVO,0.90,Base de Datos,
+406,13,24,"Es buena persona, aunque sus exámenes son bastante difíciles. Igual se aprueba si te organizas.",6,POSITIVO,0.59,Física 1,Califica justo;Poco claro al explicar
+407,16,25,"Deja bastante tarea, pero sí ayuda a llegar preparado al final. Me ayudó a entender temas que en el colegio nunca capté. Igual se aprueba si te organizas.",6,POSITIVO,0.60,Física 1,Es puntual;Poco claro al explicar
+408,15,8,Es tolerante cuando tienes algún problema y le avisas a tiempo. Sus explicaciones en la pizarra son clarísimas. Para Algoritmos es de lo mejor.,7,POSITIVO,0.98,Algoritmos,Exigente pero justo
+409,7,11,"Explica bien la teoría, pero los ejercicios casi no los practica. No es malo, pero hay mejores opciones para Base de Datos.",5,NEGATIVO,0.66,Base de Datos,Muy recomendado;Poco claro al explicar
+410,18,18,Explica con ejemplos de la vida real y así todo se entiende mejor. Sus diapositivas y ejercicios resueltos me salvaron para el parcial. Para Matemática Discreta es de lo mejor.,8,POSITIVO,0.91,Matemática Discreta,Exigente pero justo;Tolerante
+411,19,8,"Siempre responde las dudas, incluso fuera de clase por el aula virtual. Te motiva a investigar más allá de lo que entra en el examen. Sabe mucho, pero le cuesta explicar a los que van más lento. Para Algoritmos es de lo mejor.",7,POSITIVO,0.86,Algoritmos,Domina el tema;Se preocupa por sus alumnos;Es puntual
+412,1,4,"Organiza bien el curso desde la primera semana, todo claro. Para Cálculo 1 es de lo mejor.",9,POSITIVO,0.88,Cálculo 1,Muy recomendado;Es puntual
+413,1,21,"El curso es pesado y el profe no lo hace más fácil, pero tampoco es malo. Sus clases son súper dinámicas, nunca me aburrí. Se puede llevar.",6,POSITIVO,0.55,Matemática Discreta,
+414,2,22,Explica con ejemplos de la vida real y así todo se entiende mejor. Sus clases son ordenadas y siempre sube el material a tiempo. Para Matemática Discreta es de lo mejor.,10,POSITIVO,0.88,Matemática Discreta,Explica muy bien;Tolerante
+415,17,18,"Sus clases son súper dinámicas, nunca me aburrí. 100% recomendada.",7,POSITIVO,0.98,Matemática Discreta,Es puntual;Domina el tema;Tolerante
+416,13,20,"Sus clases son súper dinámicas, nunca me aburrí. Llega puntual y aprovecha bien las dos horas de clase.",10,POSITIVO,0.91,Matemática Discreta,Tolerante;Exigente pero justo
+417,18,14,"Sus clases son súper dinámicas, nunca me aburrí. Es muy paciente, te explica las veces que sea necesario. Gracias a ella aprobé Base de Datos sin problemas.",8,POSITIVO,0.95,Base de Datos,Paciente;Es puntual
+418,13,4,Fomenta la participación y no hace sentir mal a nadie por equivocarse. Te motiva a investigar más allá de lo que entra en el examen. Volvería a llevar un curso con ella.,9,POSITIVO,0.76,Cálculo 1,Buen material de clase;Responde rápido;Domina el tema
+419,2,23,"Es buena persona, aunque sus exámenes son bastante difíciles. Igual se aprueba si te organizas.",6,POSITIVO,0.59,Física 1,Paciente;Poco claro al explicar
+420,17,26,Sus explicaciones en la pizarra son clarísimas.,8,POSITIVO,0.95,Física 1,Responde rápido;Es puntual;Paciente
+421,4,5,"Sabe mucho, pero le cuesta explicar a los que van más lento. Depende de cómo aprendas tú.",5,NEGATIVO,0.45,Cálculo 2,Tolerante;Llega tarde
+422,14,17,"No explica bien, solo lee las diapositivas. Ojalá mejore para los siguientes ciclos.",4,NEGATIVO,0.86,Base de Datos,Clases aburridas;No responde mensajes
+423,14,29,"Explica bien la teoría, pero los ejercicios casi no los practica. No es malo, pero hay mejores opciones para Redes y Comunicaciones.",6,POSITIVO,0.48,Redes y Comunicaciones,Muy recomendado;Deja mucha tarea
+424,18,11,Sus explicaciones en la pizarra son clarísimas. Es tolerante cuando tienes algún problema y le avisas a tiempo. Gracias a él aprobé Base de Datos sin problemas.,8,POSITIVO,0.87,Base de Datos,Domina el tema;Explica muy bien;Buen material de clase
+425,19,30,"Me ayudó a entender temas que en el colegio nunca capté. Deja prácticas parecidas al examen, así uno llega preparado. Explica bien la teoría, pero los ejercicios casi no los practica.",7,POSITIVO,0.94,Redes y Comunicaciones,Responde rápido;Clases dinámicas;Resuelve dudas
+426,7,24,"Normal, cumple con el sílabo pero sin nada especial.",5,NEGATIVO,0.55,Física 1,Explica muy bien;Clases aburridas
+427,3,28,"Califica justo, si estudias te va bien. Siempre responde las dudas, incluso fuera de clase por el aula virtual. Gracias a ella aprobé Redes y Comunicaciones sin problemas.",10,POSITIVO,0.80,Redes y Comunicaciones,Tolerante;Exigente pero justo;Responde rápido
+428,6,7,"Es muy paciente, te explica las veces que sea necesario. Se preocupa de verdad por que aprendamos, pregunta si todos entendieron. Explica bien la teoría, pero los ejercicios casi no los practica. Volvería a llevar un curso con él.",7,POSITIVO,0.85,Algoritmos,Tolerante
+429,10,21,"Califica algo duro, aunque se le entiende cuando explica. Se puede llevar.",5,NEGATIVO,0.57,Matemática Discreta,Tolerante
+430,14,20,"Deja prácticas parecidas al examen, así uno llega preparado. Organiza bien el curso desde la primera semana, todo claro. 100% recomendada.",9,POSITIVO,0.91,Matemática Discreta,
+431,5,13,"Se demora mucho en corregir y la retroalimentación es casi nula. Si puedes elegir otro horario de Base de Datos, mejor.",1,NEGATIVO,0.93,Base de Datos,Llega tarde;Clases aburridas
+432,1,28,Llega puntual y aprovecha bien las dos horas de clase. 100% recomendada.,7,POSITIVO,0.78,Redes y Comunicaciones,Tolerante;Muy recomendado
+433,7,18,Hace que un curso pesado se sienta llevadero.,9,POSITIVO,0.80,Matemática Discreta,Exigente pero justo;Es puntual
+434,3,8,"Es muy paciente, te explica las veces que sea necesario. Para Algoritmos es de lo mejor.",10,POSITIVO,0.77,Algoritmos,Se preocupa por sus alumnos
+435,18,12,Sus diapositivas y ejercicios resueltos me salvaron para el parcial. Fomenta la participación y no hace sentir mal a nadie por equivocarse. Para Base de Datos es de lo mejor.,8,POSITIVO,0.97,Base de Datos,Muy recomendado;Tolerante;Clases dinámicas
+436,20,7,"Sus clases son muy aburridas, cuesta mantenerse atento. Llega tarde casi todas las clases y luego se queda sin tiempo para el tema. Si puedes elegir otro horario de Algoritmos, mejor.",4,NEGATIVO,0.88,Algoritmos,Desorganizado;Llega tarde
+437,15,5,"Califica justo, si estudias te va bien. Explica bien la teoría, pero los ejercicios casi no los practica. Para Cálculo 2 es de lo mejor.",7,POSITIVO,0.81,Cálculo 2,Resuelve dudas;Clases dinámicas
+438,11,21,"Deja bastante tarea, pero sí ayuda a llegar preparado al final. Igual se aprueba si te organizas.",6,POSITIVO,0.67,Matemática Discreta,Se preocupa por sus alumnos;Llega tarde
+439,1,6,"Se preocupa de verdad por que aprendamos, pregunta si todos entendieron. El profe explica muy bien, se nota que domina el tema. Para Algoritmos es de lo mejor.",9,POSITIVO,0.82,Algoritmos,Resuelve dudas;Exigente pero justo
+440,1,1,"Responde los correos rápido, eso se agradece un montón. Muy buena onda, pero sin dejar de enseñar en serio. Volvería a llevar un curso con ella.",9,POSITIVO,0.93,Cálculo 1,Paciente;Buen material de clase
+441,13,17,Avanza muy rápido y no le importa si nadie le sigue el ritmo. Sus criterios de evaluación no son claros. Ojalá mejore para los siguientes ciclos.,3,NEGATIVO,0.91,Base de Datos,
+442,12,8,"El curso es pesado y la profe no lo hace más fácil, pero tampoco es malo. Igual se aprueba si te organizas.",6,POSITIVO,0.65,Algoritmos,Clases dinámicas;Llega tarde
+443,13,7,"Explica todo muy enredado, terminé aprendiendo con videos de YouTube. Pone trabajos grupales enormes con muy poco tiempo. Si puedes elegir otro horario de Algoritmos, mejor.",4,NEGATIVO,0.91,Algoritmos,Desorganizado;No responde mensajes;Clases aburridas
+444,8,14,"Explica bien la teoría, pero los ejercicios casi no los practica. Tiene mucha paciencia con los que nos cuesta el curso. Depende de cómo aprendas tú.",6,POSITIVO,0.58,Base de Datos,Es puntual;Llega tarde
+445,19,6,"Muy buena onda, pero sin dejar de enseñar en serio. Organiza bien el curso desde la primera semana, todo claro. Para Algoritmos es de lo mejor.",10,POSITIVO,0.92,Algoritmos,Paciente
+446,14,12,Tiene mucha paciencia con los que nos cuesta el curso. Gracias a ella aprobé Base de Datos sin problemas.,9,POSITIVO,0.85,Base de Datos,Clases dinámicas
+447,8,19,Cuando le preguntas algo responde de mala gana. Sus criterios de evaluación no son claros.,2,NEGATIVO,0.81,Matemática Discreta,Clases aburridas;No responde mensajes;Llega tarde
+448,12,10,"Deja prácticas parecidas al examen, así uno llega preparado. La recomiendo full, de lo mejor que he tenido en la UPC.",10,POSITIVO,0.92,Algoritmos,Califica justo;Resuelve dudas
+449,7,2,"Califica justo, si estudias te va bien. Gracias a él aprobé Cálculo 1 sin problemas.",9,POSITIVO,0.87,Cálculo 1,Clases dinámicas;Califica justo;Muy recomendado
+450,2,27,Es tolerante cuando tienes algún problema y le avisas a tiempo. Para Física 1 es de lo mejor.,9,POSITIVO,0.88,Física 1,Resuelve dudas;Exigente pero justo;Es puntual
+451,13,28,Explica con ejemplos de la vida real y así todo se entiende mejor. Ojalá dicte más cursos.,9,POSITIVO,0.90,Redes y Comunicaciones,Resuelve dudas;Es puntual;Califica justo
+452,17,30,"Califica algo duro, aunque se le entiende cuando explica. Depende de cómo aprendas tú.",6,POSITIVO,0.68,Redes y Comunicaciones,Clases dinámicas;No responde mensajes
+453,14,14,"Al inicio parece estricta, luego entiendes su forma de enseñar. No explica bien, solo lee las diapositivas. Igual se aprueba si te organizas.",5,NEGATIVO,0.57,Base de Datos,Clases dinámicas
+454,13,27,"Normal, cumple con el sílabo pero sin nada especial. Organiza bien el curso desde la primera semana, todo claro. No es malo, pero hay mejores opciones para Física 1.",6,NEUTRAL,0.53,Física 1,Buen material de clase;No responde mensajes
+455,4,1,"Sus clases son ordenadas y siempre sube el material a tiempo. Deja prácticas parecidas al examen, así uno llega preparado. Si llevas Cálculo 1 con ella, vas a aprender de verdad.",10,POSITIVO,0.86,Cálculo 1,Responde rápido;Buen material de clase
+456,7,17,"Su material es bueno, pero las clases a veces se alargan demasiado. Te motiva a investigar más allá de lo que entra en el examen. Se puede llevar.",6,POSITIVO,0.64,Base de Datos,Domina el tema;Califica duro
+457,12,23,"Se preocupa de verdad por que aprendamos, pregunta si todos entendieron. Gracias a él aprobé Física 1 sin problemas.",7,POSITIVO,0.91,Física 1,Se preocupa por sus alumnos;Clases dinámicas
+458,19,4,"Llega puntual y aprovecha bien las dos horas de clase. Es exigente pero justo, aprendí bastante. Para Cálculo 1 es de lo mejor.",9,POSITIVO,0.75,Cálculo 1,Explica muy bien;Domina el tema;Muy recomendado
+459,6,2,"Es muy paciente, te explica las veces que sea necesario. Si llevas Cálculo 1 con él, vas a aprender de verdad.",9,POSITIVO,0.82,Cálculo 1,
+460,14,11,"Cuando le preguntas algo responde de mala gana. Falta seguido y las clases de recuperación son a horas imposibles. Si puedes elegir otro horario de Base de Datos, mejor.",4,NEGATIVO,0.79,Base de Datos,Deja mucha tarea
+461,16,2,"Es exigente pero justo, aprendí bastante. Sus clases son súper dinámicas, nunca me aburrí. Gracias a él aprobé Cálculo 1 sin problemas.",8,POSITIVO,0.75,Cálculo 1,Tolerante;Domina el tema
+462,4,23,"Deja bastante tarea, pero sí ayuda a llegar preparado al final. Explica todo muy enredado, terminé aprendiendo con videos de YouTube.",5,NEGATIVO,0.62,Física 1,Paciente
+463,11,10,Sus diapositivas y ejercicios resueltos me salvaron para el parcial. 100% recomendada.,10,POSITIVO,0.84,Algoritmos,Resuelve dudas;Explica muy bien
+464,5,12,"Se preocupa de verdad por que aprendamos, pregunta si todos entendieron. Sus diapositivas y ejercicios resueltos me salvaron para el parcial. Si llevas Base de Datos con ella, vas a aprender de verdad.",10,POSITIVO,0.82,Base de Datos,Paciente;Explica muy bien
+465,9,27,"Llega puntual y aprovecha bien las dos horas de clase. Da retroalimentación de los trabajos, sabes exactamente en qué fallaste. Ojalá dicte más cursos.",9,POSITIVO,0.93,Física 1,
+466,7,19,"Hace que un curso pesado se sienta llevadero. El profe explica muy bien, se nota que domina el tema. Para Matemática Discreta es de lo mejor.",8,POSITIVO,0.79,Matemática Discreta,Paciente;Califica justo;Es puntual
+467,19,14,"Sabe mucho, pero le cuesta explicar a los que van más lento. Depende de cómo aprendas tú.",6,POSITIVO,0.52,Base de Datos,Se preocupa por sus alumnos;Poco claro al explicar
+468,16,6,"Deja prácticas parecidas al examen, así uno llega preparado. 100% recomendado.",10,POSITIVO,0.89,Algoritmos,
+469,19,15,"Hace que un curso pesado se sienta llevadero. Lo recomiendo full, de lo mejor que he tenido en la UPC. Al inicio parece estricto, luego entiendes su forma de enseñar.",8,POSITIVO,0.91,Matemática Discreta,Es puntual;Califica justo;Exigente pero justo
+470,12,12,"Deja prácticas parecidas al examen, así uno llega preparado. El curso es pesado y la profe no lo hace más fácil, pero tampoco es malo. Ojalá dicte más cursos.",7,POSITIVO,0.82,Base de Datos,Clases dinámicas;Explica muy bien
+471,2,18,"Sus explicaciones en la pizarra son clarísimas. Responde los correos rápido, eso se agradece un montón.",8,POSITIVO,0.87,Matemática Discreta,Se preocupa por sus alumnos;Muy recomendado;Exigente pero justo
+472,8,11,"Siempre responde las dudas, incluso fuera de clase por el aula virtual. Hace que un curso pesado se sienta llevadero.",7,POSITIVO,0.98,Base de Datos,Es puntual
+473,15,4,"Al inicio parece estricta, luego entiendes su forma de enseñar. Muy buena onda, pero sin dejar de enseñar en serio. Se puede llevar.",6,POSITIVO,0.48,Cálculo 1,Es puntual;Desorganizado
+474,12,9,"Sus clases son ordenadas y siempre sube el material a tiempo. Es muy paciente, te explica las veces que sea necesario. Si llevas Algoritmos con él, vas a aprender de verdad.",7,POSITIVO,0.81,Algoritmos,Clases dinámicas;Califica justo;Exigente pero justo
+475,20,24,"Hace que un curso pesado se sienta llevadero. Si llevas Física 1 con ella, vas a aprender de verdad.",7,POSITIVO,0.87,Física 1,Tolerante;Buen material de clase;Califica justo
+476,14,23,"Al inicio parece estricto, luego entiendes su forma de enseñar. No es malo, pero hay mejores opciones para Física 1.",5,NEGATIVO,0.55,Física 1,Resuelve dudas;Deja mucha tarea
+477,8,20,"El curso es pesado y la profe no lo hace más fácil, pero tampoco es malo. Se puede llevar.",5,NEGATIVO,0.63,Matemática Discreta,Resuelve dudas;No responde mensajes
+478,1,30,"Tiene mucha paciencia con los que nos cuesta el curso. Su material es bueno, pero las clases a veces se alargan demasiado. Gracias a ella aprobé Redes y Comunicaciones sin problemas.",8,POSITIVO,0.82,Redes y Comunicaciones,Tolerante;Paciente;Domina el tema
+479,16,23,"Su material es bueno, pero las clases a veces se alargan demasiado. No acepta sugerencias de los alumnos para mejorar la clase. Igual se aprueba si te organizas.",5,NEGATIVO,0.61,Física 1,Responde rápido
+480,20,21,Deja demasiada tarea para un curso de pocos créditos. Pone trabajos grupales enormes con muy poco tiempo. Ojalá mejore para los siguientes ciclos.,4,NEGATIVO,0.78,Matemática Discreta,Llega tarde
+481,10,4,"Sus explicaciones en la pizarra son clarísimas. Sus clases son ordenadas y siempre sube el material a tiempo. Explica bien la teoría, pero los ejercicios casi no los practica. Gracias a ella aprobé Cálculo 1 sin problemas.",7,POSITIVO,0.75,Cálculo 1,Resuelve dudas;Clases dinámicas
+482,2,11,Es exigente; si no estudias desde el inicio te complicas. Igual se aprueba si te organizas.,5,NEGATIVO,0.63,Base de Datos,Responde rápido
+483,17,6,"Responde los correos rápido, eso se agradece un montón. Da retroalimentación de los trabajos, sabes exactamente en qué fallaste. Si llevas Algoritmos con él, vas a aprender de verdad.",10,POSITIVO,0.85,Algoritmos,Resuelve dudas;Tolerante;Califica justo
+484,2,20,"Deja bastante tarea, pero sí ayuda a llegar preparado al final. Tiene mucha paciencia con los que nos cuesta el curso. Igual se aprueba si te organizas.",6,POSITIVO,0.51,Matemática Discreta,Clases dinámicas
+485,4,18,"La recomiendo full, de lo mejor que he tenido en la UPC. Volvería a llevar un curso con ella.",9,POSITIVO,0.83,Matemática Discreta,Responde rápido;Tolerante;Exigente pero justo
+486,10,30,"Califica justo, si estudias te va bien. Ojalá dicte más cursos.",8,POSITIVO,0.79,Redes y Comunicaciones,Califica justo;Responde rápido;Muy recomendado
+487,14,1,Fomenta la participación y no hace sentir mal a nadie por equivocarse. Gracias a ella aprobé Cálculo 1 sin problemas.,9,POSITIVO,0.96,Cálculo 1,Domina el tema;Exigente pero justo
+488,4,22,Llega puntual y aprovecha bien las dos horas de clase. 100% recomendada.,10,POSITIVO,0.95,Matemática Discreta,Buen material de clase;Paciente;Domina el tema
+489,10,24,"No explica bien, solo lee las diapositivas. Pone trabajos grupales enormes con muy poco tiempo. No lo recomendaría para Física 1.",4,NEGATIVO,0.85,Física 1,Califica duro
+490,1,29,"Es muy desorganizado, cambia las fechas de las entregas a cada rato. No responde los mensajes del aula virtual, te deja en visto días. Ojalá mejore para los siguientes ciclos.",4,NEGATIVO,0.78,Redes y Comunicaciones,Califica duro;Clases aburridas
+491,19,3,"Las notas las sube tardísimo, no sabes cómo vas en el curso. No lo recomendaría para Cálculo 1.",4,NEGATIVO,0.81,Cálculo 1,Llega tarde;Clases aburridas
+492,14,28,"La profe explica muy bien, se nota que domina el tema.",10,POSITIVO,0.83,Redes y Comunicaciones,Muy recomendado;Domina el tema
+493,7,3,"Deja bastante tarea, pero sí ayuda a llegar preparado al final. Te motiva a investigar más allá de lo que entra en el examen. Igual se aprueba si te organizas.",6,POSITIVO,0.53,Cálculo 1,Se preocupa por sus alumnos;Llega tarde
+494,10,28,"Explica con ejemplos de la vida real y así todo se entiende mejor. Tiene mucha paciencia con los que nos cuesta el curso. Si llevas Redes y Comunicaciones con ella, vas a aprender de verdad.",8,POSITIVO,0.76,Redes y Comunicaciones,Se preocupa por sus alumnos
+495,2,24,"Normal, cumple con el sílabo pero sin nada especial. Siempre responde las dudas, incluso fuera de clase por el aula virtual. Depende de cómo aprendas tú.",6,POSITIVO,0.55,Física 1,Resuelve dudas;Clases aburridas
+496,18,29,"No responde los mensajes del aula virtual, te deja en visto días. No acepta sugerencias de los alumnos para mejorar la clase.",3,NEGATIVO,0.89,Redes y Comunicaciones,Llega tarde;Clases aburridas
+497,16,17,"Da retroalimentación de los trabajos, sabes exactamente en qué fallaste. Sus diapositivas y ejercicios resueltos me salvaron para el parcial. Normal, cumple con el sílabo pero sin nada especial. Si llevas Base de Datos con él, vas a aprender de verdad.",7,POSITIVO,0.96,Base de Datos,Resuelve dudas;Explica muy bien;Responde rápido
+498,13,11,"Siempre responde las dudas, incluso fuera de clase por el aula virtual. Para Base de Datos es de lo mejor.",7,POSITIVO,0.98,Base de Datos,Paciente
+499,6,19,"Califica justo, si estudias te va bien. Para Matemática Discreta es de lo mejor.",7,POSITIVO,0.78,Matemática Discreta,Explica muy bien;Muy recomendado;Se preocupa por sus alumnos
+500,11,19,"Deja prácticas parecidas al examen, así uno llega preparado. Organiza bien el curso desde la primera semana, todo claro.",9,POSITIVO,0.87,Matemática Discreta,Clases dinámicas
+501,3,16,"Responde los correos rápido, eso se agradece un montón. La profe explica muy bien, se nota que domina el tema. 100% recomendada.",9,POSITIVO,0.87,Matemática Discreta,Resuelve dudas
+502,14,22,Sus clases son ordenadas y siempre sube el material a tiempo. Es tolerante cuando tienes algún problema y le avisas a tiempo.,8,POSITIVO,0.74,Matemática Discreta,Domina el tema;Responde rápido
+503,10,18,Explica con ejemplos de la vida real y así todo se entiende mejor. Hace que un curso pesado se sienta llevadero. Volvería a llevar un curso con ella.,8,POSITIVO,0.83,Matemática Discreta,Domina el tema;Muy recomendado
+504,10,1,"Es muy paciente, te explica las veces que sea necesario. Sus explicaciones en la pizarra son clarísimas. Ojalá dicte más cursos.",10,POSITIVO,0.95,Cálculo 1,Paciente;Domina el tema
+505,2,13,"Sus clases son muy aburridas, cuesta mantenerse atento. Pone trabajos grupales enormes con muy poco tiempo. Ojalá mejore para los siguientes ciclos.",2,NEGATIVO,0.76,Base de Datos,Llega tarde;Deja mucha tarea;Desorganizado
+506,7,5,Es exigente; si no estudias desde el inicio te complicas. Sus clases son ordenadas y siempre sube el material a tiempo. Depende de cómo aprendas tú.,6,POSITIVO,0.52,Cálculo 2,
+507,15,10,"Deja prácticas parecidas al examen, así uno llega preparado. Ojalá dicte más cursos.",10,POSITIVO,0.77,Algoritmos,Califica justo
+508,20,15,"Su material es bueno, pero las clases a veces se alargan demasiado. Deja demasiada tarea para un curso de pocos créditos. Igual se aprueba si te organizas.",5,NEGATIVO,0.61,Matemática Discreta,
+509,16,12,"Sus clases son ordenadas y siempre sube el material a tiempo. Organiza bien el curso desde la primera semana, todo claro. Volvería a llevar un curso con ella.",9,POSITIVO,0.86,Base de Datos,Tolerante;Domina el tema;Clases dinámicas
+510,16,10,Sus clases son ordenadas y siempre sube el material a tiempo. Tiene mucha paciencia con los que nos cuesta el curso. Para Algoritmos es de lo mejor.,10,POSITIVO,0.89,Algoritmos,Muy recomendado;Buen material de clase;Exigente pero justo
+511,10,8,Llega puntual y aprovecha bien las dos horas de clase. Sus clases son ordenadas y siempre sube el material a tiempo. Volvería a llevar un curso con ella.,9,POSITIVO,0.76,Algoritmos,Se preocupa por sus alumnos;Buen material de clase;Paciente
+512,5,4,"Da retroalimentación de los trabajos, sabes exactamente en qué fallaste. La profe explica muy bien, se nota que domina el tema. 100% recomendada.",9,POSITIVO,0.95,Cálculo 1,Resuelve dudas
+513,3,25,"Responde dudas, aunque a veces tarda un poco. No es malo, pero hay mejores opciones para Física 1.",6,NEUTRAL,0.67,Física 1,Domina el tema
+514,17,10,"Organiza bien el curso desde la primera semana, todo claro. Califica justo, si estudias te va bien. Gracias a ella aprobé Algoritmos sin problemas.",10,POSITIVO,0.89,Algoritmos,Buen material de clase;Se preocupa por sus alumnos;Muy recomendado
+515,2,6,Sus explicaciones en la pizarra son clarísimas. 100% recomendado.,8,POSITIVO,0.92,Algoritmos,Explica muy bien;Es puntual
+516,10,15,"Califica algo duro, aunque se le entiende cuando explica. Deja demasiada tarea para un curso de pocos créditos. Depende de cómo aprendas tú.",5,NEGATIVO,0.47,Matemática Discreta,
+517,2,10,Explica con ejemplos de la vida real y así todo se entiende mejor. Te motiva a investigar más allá de lo que entra en el examen. Volvería a llevar un curso con ella.,7,POSITIVO,0.75,Algoritmos,
+518,12,24,"Sus explicaciones en la pizarra son clarísimas. Al inicio parece estricta, luego entiendes su forma de enseñar. Para Física 1 es de lo mejor.",8,POSITIVO,0.90,Física 1,Explica muy bien;Califica justo
+519,4,30,"Al inicio parece estricta, luego entiendes su forma de enseñar. Se puede llevar.",6,POSITIVO,0.67,Redes y Comunicaciones,Muy recomendado;Califica duro
+520,16,28,"Se preocupa de verdad por que aprendamos, pregunta si todos entendieron. Hace que un curso pesado se sienta llevadero. Volvería a llevar un curso con ella.",10,POSITIVO,0.75,Redes y Comunicaciones,Se preocupa por sus alumnos;Califica justo
+521,1,7,Falta seguido y las clases de recuperación son a horas imposibles. Avanza muy rápido y no le importa si nadie le sigue el ritmo. Ojalá mejore para los siguientes ciclos.,4,NEGATIVO,0.87,Algoritmos,Califica duro;No responde mensajes;Clases aburridas
+522,10,6,"Da retroalimentación de los trabajos, sabes exactamente en qué fallaste. Sus clases son ordenadas y siempre sube el material a tiempo. Si llevas Algoritmos con él, vas a aprender de verdad.",10,POSITIVO,0.89,Algoritmos,Buen material de clase;Muy recomendado;Se preocupa por sus alumnos
+523,4,3,"Califica justo, si estudias te va bien. Te motiva a investigar más allá de lo que entra en el examen. Deja bastante tarea, pero sí ayuda a llegar preparado al final. Ojalá dicte más cursos.",7,POSITIVO,0.95,Cálculo 1,Paciente;Explica muy bien
+524,19,7,"Explica todo muy enredado, terminé aprendiendo con videos de YouTube. Si puedes elegir otro horario de Algoritmos, mejor.",2,NEGATIVO,0.88,Algoritmos,Desorganizado
+525,3,17,"Normal, cumple con el sílabo pero sin nada especial. Depende de cómo aprendas tú.",5,NEGATIVO,0.52,Base de Datos,Exigente pero justo;Clases aburridas
+526,20,10,"Siempre responde las dudas, incluso fuera de clase por el aula virtual. 100% recomendada.",7,POSITIVO,0.94,Algoritmos,Califica justo;Clases dinámicas;Explica muy bien
+527,6,23,"Deja bastante tarea, pero sí ayuda a llegar preparado al final. No es malo, pero hay mejores opciones para Física 1.",6,POSITIVO,0.58,Física 1,Califica justo
+528,18,25,"Explica todo muy enredado, terminé aprendiendo con videos de YouTube. No explica bien, solo lee las diapositivas. Ojalá mejore para los siguientes ciclos.",4,NEGATIVO,0.85,Física 1,Poco claro al explicar
+529,9,12,Es tolerante cuando tienes algún problema y le avisas a tiempo. Llega puntual y aprovecha bien las dos horas de clase. Volvería a llevar un curso con ella.,9,POSITIVO,0.87,Base de Datos,
+530,9,8,"Muy buena onda, pero sin dejar de enseñar en serio. Me ayudó a entender temas que en el colegio nunca capté. Gracias a ella aprobé Algoritmos sin problemas.",9,POSITIVO,0.77,Algoritmos,Explica muy bien;Califica justo
+531,12,25,Los exámenes no tienen nada que ver con lo que enseña en clase. No lo recomendaría para Física 1.,2,NEGATIVO,0.80,Física 1,Califica duro;Clases aburridas;Llega tarde
+532,13,25,"Sus clases son muy aburridas, cuesta mantenerse atento. Califica muy duro y no explica por qué te baja puntos.",4,NEGATIVO,0.94,Física 1,Desorganizado;Califica duro;No responde mensajes
+533,19,29,"Sus clases son muy aburridas, cuesta mantenerse atento.",1,NEGATIVO,0.86,Redes y Comunicaciones,Clases aburridas;No responde mensajes
+534,16,13,"Responde dudas, aunque a veces tarda un poco. Pone trabajos grupales enormes con muy poco tiempo. Igual se aprueba si te organizas.",5,NEGATIVO,0.67,Base de Datos,Clases dinámicas;Desorganizado
+535,12,6,"Te motiva a investigar más allá de lo que entra en el examen. El profe explica muy bien, se nota que domina el tema.",7,POSITIVO,0.87,Algoritmos,Resuelve dudas
+536,18,8,Me ayudó a entender temas que en el colegio nunca capté. Tiene mucha paciencia con los que nos cuesta el curso. Ojalá dicte más cursos.,8,POSITIVO,0.77,Algoritmos,Tolerante
+537,18,20,"Sus explicaciones en la pizarra son clarísimas. La recomiendo full, de lo mejor que he tenido en la UPC. Si llevas Matemática Discreta con ella, vas a aprender de verdad.",9,POSITIVO,0.89,Matemática Discreta,Responde rápido
+538,5,22,Sus explicaciones en la pizarra son clarísimas. Sus diapositivas y ejercicios resueltos me salvaron para el parcial.,9,POSITIVO,0.78,Matemática Discreta,Califica justo;Paciente;Es puntual
+539,11,27,"Lo recomiendo full, de lo mejor que he tenido en la UPC. Califica justo, si estudias te va bien. Gracias a él aprobé Física 1 sin problemas.",10,POSITIVO,0.95,Física 1,
+540,19,25,Los exámenes no tienen nada que ver con lo que enseña en clase. No sube el material a tiempo y hay que estudiar por tu cuenta.,4,NEGATIVO,0.90,Física 1,Deja mucha tarea;Califica duro;No responde mensajes
+541,2,9,"Es exigente pero justo, aprendí bastante. El profe explica muy bien, se nota que domina el tema. 100% recomendado.",7,POSITIVO,0.88,Algoritmos,Domina el tema;Explica muy bien
+542,13,30,"Me ayudó a entender temas que en el colegio nunca capté. Sus diapositivas y ejercicios resueltos me salvaron para el parcial. Si llevas Redes y Comunicaciones con ella, vas a aprender de verdad.",9,POSITIVO,0.86,Redes y Comunicaciones,Clases dinámicas;Califica justo;Resuelve dudas
+543,3,6,Me ayudó a entender temas que en el colegio nunca capté. Sus clases son ordenadas y siempre sube el material a tiempo. Para Algoritmos es de lo mejor.,9,POSITIVO,0.81,Algoritmos,Buen material de clase
+544,4,12,"Sus clases son ordenadas y siempre sube el material a tiempo. Explica con ejemplos de la vida real y así todo se entiende mejor. Si llevas Base de Datos con ella, vas a aprender de verdad.",9,POSITIVO,0.86,Base de Datos,Califica justo
+545,6,16,"Se preocupa de verdad por que aprendamos, pregunta si todos entendieron. Te motiva a investigar más allá de lo que entra en el examen. Gracias a ella aprobé Matemática Discreta sin problemas.",9,POSITIVO,0.79,Matemática Discreta,Es puntual;Califica justo;Resuelve dudas
+546,8,15,"Responde los correos rápido, eso se agradece un montón. Deja prácticas parecidas al examen, así uno llega preparado. Al inicio parece estricto, luego entiendes su forma de enseñar.",7,POSITIVO,0.97,Matemática Discreta,Resuelve dudas;Exigente pero justo
+547,17,3,"Muy buena onda, pero sin dejar de enseñar en serio. Sus diapositivas y ejercicios resueltos me salvaron para el parcial. Volvería a llevar un curso con ella.",7,POSITIVO,0.91,Cálculo 1,Clases dinámicas
+548,12,29,"Es buena persona, aunque sus exámenes son bastante difíciles. Te motiva a investigar más allá de lo que entra en el examen. No es malo, pero hay mejores opciones para Redes y Comunicaciones.",6,POSITIVO,0.67,Redes y Comunicaciones,Paciente
+549,7,13,"Responde los correos rápido, eso se agradece un montón. Volvería a llevar un curso con él.",7,POSITIVO,0.82,Base de Datos,Explica muy bien;Muy recomendado
+550,9,3,"Responde dudas, aunque a veces tarda un poco.",5,NEGATIVO,0.61,Cálculo 1,Buen material de clase
+551,6,17,"Su material es bueno, pero las clases a veces se alargan demasiado. Igual se aprueba si te organizas.",6,POSITIVO,0.50,Base de Datos,Domina el tema;Califica duro
+552,8,30,"Sus clases son súper dinámicas, nunca me aburrí. Hace que un curso pesado se sienta llevadero. Volvería a llevar un curso con ella.",8,POSITIVO,0.87,Redes y Comunicaciones,Domina el tema;Se preocupa por sus alumnos;Muy recomendado
+553,6,28,"Siempre responde las dudas, incluso fuera de clase por el aula virtual. Sus clases son ordenadas y siempre sube el material a tiempo. Para Redes y Comunicaciones es de lo mejor.",7,POSITIVO,0.84,Redes y Comunicaciones,Se preocupa por sus alumnos;Paciente;Exigente pero justo
+554,2,15,"Me ayudó a entender temas que en el colegio nunca capté. El profe explica muy bien, se nota que domina el tema. Si llevas Matemática Discreta con él, vas a aprender de verdad.",7,POSITIVO,0.88,Matemática Discreta,Califica justo;Exigente pero justo;Paciente
+555,17,15,"Deja bastante tarea, pero sí ayuda a llegar preparado al final.",6,POSITIVO,0.48,Matemática Discreta,Califica justo;No responde mensajes
+556,19,27,"Fomenta la participación y no hace sentir mal a nadie por equivocarse. Muy buena onda, pero sin dejar de enseñar en serio. 100% recomendado.",7,POSITIVO,0.97,Física 1,Responde rápido;Clases dinámicas
+557,10,14,"Califica algo duro, aunque se le entiende cuando explica. Me ayudó a entender temas que en el colegio nunca capté.",6,POSITIVO,0.54,Base de Datos,Califica justo
+558,3,12,Es tolerante cuando tienes algún problema y le avisas a tiempo.,7,POSITIVO,0.95,Base de Datos,Exigente pero justo
+559,19,28,"Sus diapositivas y ejercicios resueltos me salvaron para el parcial. Muy buena onda, pero sin dejar de enseñar en serio. Para Redes y Comunicaciones es de lo mejor.",9,POSITIVO,0.88,Redes y Comunicaciones,Resuelve dudas
+560,4,9,"Es muy paciente, te explica las veces que sea necesario. Muy buena onda, pero sin dejar de enseñar en serio. Para Algoritmos es de lo mejor.",9,POSITIVO,0.74,Algoritmos,Responde rápido
+561,17,20,"Fomenta la participación y no hace sentir mal a nadie por equivocarse. La profe explica muy bien, se nota que domina el tema. Si llevas Matemática Discreta con ella, vas a aprender de verdad.",9,POSITIVO,0.82,Matemática Discreta,
+562,3,26,Sus diapositivas y ejercicios resueltos me salvaron para el parcial. 100% recomendada.,8,POSITIVO,0.87,Física 1,
+563,3,30,Sus diapositivas y ejercicios resueltos me salvaron para el parcial. Explica con ejemplos de la vida real y así todo se entiende mejor. Volvería a llevar un curso con ella.,9,POSITIVO,0.78,Redes y Comunicaciones,Se preocupa por sus alumnos;Exigente pero justo
+564,5,8,Sus diapositivas y ejercicios resueltos me salvaron para el parcial. Explica con ejemplos de la vida real y así todo se entiende mejor. Ojalá dicte más cursos.,9,POSITIVO,0.85,Algoritmos,Paciente;Califica justo;Es puntual
+565,1,23,"Siempre responde las dudas, incluso fuera de clase por el aula virtual. Llega puntual y aprovecha bien las dos horas de clase. Explica bien la teoría, pero los ejercicios casi no los practica. Si llevas Física 1 con él, vas a aprender de verdad.",7,POSITIVO,0.77,Física 1,Es puntual;Clases dinámicas
+566,11,19,Hace que un curso pesado se sienta llevadero.,8,POSITIVO,0.77,Matemática Discreta,Explica muy bien;Se preocupa por sus alumnos;Muy recomendado
+567,2,15,No acepta sugerencias de los alumnos para mejorar la clase. Deja demasiada tarea para un curso de pocos créditos.,4,NEGATIVO,0.75,Matemática Discreta,Llega tarde;Califica duro
+568,10,7,"Normal, cumple con el sílabo pero sin nada especial. Califica justo, si estudias te va bien.",6,POSITIVO,0.62,Algoritmos,Buen material de clase;Desorganizado
+569,4,7,Avanza muy rápido y no le importa si nadie le sigue el ritmo. Me costó mucho aprobar Algoritmos así.,3,NEGATIVO,0.87,Algoritmos,Desorganizado;Deja mucha tarea;Clases aburridas
+570,3,14,"Es muy paciente, te explica las veces que sea necesario. Si llevas Base de Datos con ella, vas a aprender de verdad.",7,POSITIVO,0.93,Base de Datos,Tolerante;Exigente pero justo
+571,9,17,"Responde dudas, aunque a veces tarda un poco. Explica con ejemplos de la vida real y así todo se entiende mejor. Depende de cómo aprendas tú.",6,NEUTRAL,0.66,Base de Datos,Responde rápido
+572,8,17,"Se preocupa de verdad por que aprendamos, pregunta si todos entendieron. Lo recomiendo full, de lo mejor que he tenido en la UPC. Califica algo duro, aunque se le entiende cuando explica. Ojalá dicte más cursos.",7,POSITIVO,0.76,Base de Datos,Tolerante
+573,16,22,"Es exigente pero justo, aprendí bastante. Me ayudó a entender temas que en el colegio nunca capté. Volvería a llevar un curso con ella.",10,POSITIVO,0.78,Matemática Discreta,
+574,20,1,"Llega puntual y aprovecha bien las dos horas de clase. Sus clases son ordenadas y siempre sube el material a tiempo. Si llevas Cálculo 1 con ella, vas a aprender de verdad.",9,POSITIVO,0.85,Cálculo 1,
+575,5,15,"El curso es pesado y el profe no lo hace más fácil, pero tampoco es malo. Es exigente pero justo, aprendí bastante. Igual se aprueba si te organizas.",6,POSITIVO,0.53,Matemática Discreta,Clases dinámicas
+576,8,23,"El curso es pesado y el profe no lo hace más fácil, pero tampoco es malo. Igual se aprueba si te organizas.",6,POSITIVO,0.60,Física 1,Tolerante
+577,14,30,"Califica justo, si estudias te va bien. Deja prácticas parecidas al examen, así uno llega preparado. 100% recomendada.",10,POSITIVO,0.75,Redes y Comunicaciones,Paciente;Califica justo
+578,16,13,"Hace que un curso pesado se sienta llevadero. Fomenta la participación y no hace sentir mal a nadie por equivocarse. Califica algo duro, aunque se le entiende cuando explica.",7,POSITIVO,0.79,Base de Datos,Tolerante
+579,9,29,Avanza muy rápido y no le importa si nadie le sigue el ritmo. Ojalá mejore para los siguientes ciclos.,4,NEGATIVO,0.86,Redes y Comunicaciones,Califica duro;No responde mensajes;Clases aburridas
+580,6,10,"Es muy paciente, te explica las veces que sea necesario. Para Algoritmos es de lo mejor.",9,POSITIVO,0.75,Algoritmos,Es puntual;Resuelve dudas;Clases dinámicas
+581,16,8,"Deja prácticas parecidas al examen, así uno llega preparado. Para Algoritmos es de lo mejor.",9,POSITIVO,0.91,Algoritmos,Exigente pero justo;Domina el tema;Es puntual
+582,2,25,"Responde dudas, aunque a veces tarda un poco. Sus clases son muy aburridas, cuesta mantenerse atento. Igual se aprueba si te organizas.",5,NEUTRAL,0.67,Física 1,
+583,5,10,"Deja prácticas parecidas al examen, así uno llega preparado. Siempre responde las dudas, incluso fuera de clase por el aula virtual.",10,POSITIVO,0.80,Algoritmos,Se preocupa por sus alumnos
+584,17,24,"Sabe mucho, pero le cuesta explicar a los que van más lento. No sube el material a tiempo y hay que estudiar por tu cuenta. Igual se aprueba si te organizas.",5,NEGATIVO,0.63,Física 1,
+585,5,13,"Explica bien la teoría, pero los ejercicios casi no los practica. No sube el material a tiempo y hay que estudiar por tu cuenta. No es malo, pero hay mejores opciones para Base de Datos.",5,NEGATIVO,0.56,Base de Datos,Paciente;Califica duro
+586,11,24,"Califica algo duro, aunque se le entiende cuando explica. Deja demasiada tarea para un curso de pocos créditos. Se puede llevar.",5,NEGATIVO,0.54,Física 1,Buen material de clase
+587,11,18,"Normal, cumple con el sílabo pero sin nada especial. Igual se aprueba si te organizas.",6,POSITIVO,0.54,Matemática Discreta,Se preocupa por sus alumnos;Califica duro
+588,15,19,"Es tolerante cuando tienes algún problema y le avisas a tiempo. Si llevas Matemática Discreta con él, vas a aprender de verdad.",8,POSITIVO,0.82,Matemática Discreta,
+589,7,5,Deja demasiada tarea para un curso de pocos créditos. No lo recomendaría para Cálculo 2.,3,NEGATIVO,0.89,Cálculo 2,Deja mucha tarea
+590,16,11,"Las clases están bien, pero a veces llega un poco tarde. Se puede llevar.",6,POSITIVO,0.55,Base de Datos,Califica justo
+591,8,27,"Es exigente pero justo, aprendí bastante. Se preocupa de verdad por que aprendamos, pregunta si todos entendieron. 100% recomendado.",7,POSITIVO,0.93,Física 1,Buen material de clase
+592,15,7,Se demora mucho en corregir y la retroalimentación es casi nula. Llega tarde casi todas las clases y luego se queda sin tiempo para el tema. No lo recomendaría para Algoritmos.,4,NEGATIVO,0.83,Algoritmos,Llega tarde;Poco claro al explicar
+593,4,15,"Deja prácticas parecidas al examen, así uno llega preparado. Fomenta la participación y no hace sentir mal a nadie por equivocarse. Gracias a él aprobé Matemática Discreta sin problemas.",7,POSITIVO,0.95,Matemática Discreta,
+594,3,18,"Sabe mucho, pero le cuesta explicar a los que van más lento. Se puede llevar.",6,POSITIVO,0.47,Matemática Discreta,
+595,11,30,Sus diapositivas y ejercicios resueltos me salvaron para el parcial. Me ayudó a entender temas que en el colegio nunca capté. 100% recomendada.,8,POSITIVO,0.74,Redes y Comunicaciones,
+596,17,1,Tiene mucha paciencia con los que nos cuesta el curso. Te motiva a investigar más allá de lo que entra en el examen. Ojalá dicte más cursos.,10,POSITIVO,0.87,Cálculo 1,Exigente pero justo;Resuelve dudas;Es puntual
+597,5,19,"Organiza bien el curso desde la primera semana, todo claro. Tiene mucha paciencia con los que nos cuesta el curso. Sabe mucho, pero le cuesta explicar a los que van más lento.",7,POSITIVO,0.94,Matemática Discreta,Exigente pero justo;Muy recomendado
+598,20,3,"Normal, cumple con el sílabo pero sin nada especial. La profe explica muy bien, se nota que domina el tema. Se puede llevar.",6,POSITIVO,0.57,Cálculo 1,Resuelve dudas;Clases aburridas
+599,14,3,"Es buena persona, aunque sus exámenes son bastante difíciles. Depende de cómo aprendas tú.",6,POSITIVO,0.63,Cálculo 1,Es puntual;Llega tarde
+600,18,7,Sus diapositivas y ejercicios resueltos me salvaron para el parcial. Gracias a él aprobé Algoritmos sin problemas.,7,POSITIVO,0.92,Algoritmos,
+601,19,2,"Da retroalimentación de los trabajos, sabes exactamente en qué fallaste. Si llevas Cálculo 1 con él, vas a aprender de verdad.",8,POSITIVO,0.89,Cálculo 1,Buen material de clase;Califica justo;Resuelve dudas
+602,5,2,"Fomenta la participación y no hace sentir mal a nadie por equivocarse. Responde los correos rápido, eso se agradece un montón. Si llevas Cálculo 1 con él, vas a aprender de verdad.",8,POSITIVO,0.84,Cálculo 1,
+603,16,26,Sus diapositivas y ejercicios resueltos me salvaron para el parcial. Te motiva a investigar más allá de lo que entra en el examen. Ojalá dicte más cursos.,10,POSITIVO,0.94,Física 1,
+604,15,11,"Sus explicaciones en la pizarra son clarísimas. El profe explica muy bien, se nota que domina el tema. Gracias a él aprobé Base de Datos sin problemas.",9,POSITIVO,0.77,Base de Datos,Responde rápido;Paciente
+605,19,21,Califica muy duro y no explica por qué te baja puntos. Ojalá mejore para los siguientes ciclos.,4,NEGATIVO,0.95,Matemática Discreta,Desorganizado;Deja mucha tarea
+606,19,5,"Es buena persona, aunque sus exámenes son bastante difíciles. Es exigente pero justo, aprendí bastante. Se puede llevar.",6,POSITIVO,0.62,Cálculo 2,Muy recomendado;Deja mucha tarea
+607,9,21,Pone trabajos grupales enormes con muy poco tiempo. No lo recomendaría para Matemática Discreta.,4,NEGATIVO,0.86,Matemática Discreta,
+608,10,27,"Es buena persona, aunque sus exámenes son bastante difíciles. Se puede llevar.",6,POSITIVO,0.60,Física 1,Clases dinámicas;Califica duro
+609,9,6,"Califica justo, si estudias te va bien. Para Algoritmos es de lo mejor.",10,POSITIVO,0.90,Algoritmos,Califica justo
+610,8,24,"Sabe mucho, pero le cuesta explicar a los que van más lento. Se puede llevar.",6,POSITIVO,0.45,Física 1,Exigente pero justo;Deja mucha tarea
+611,11,9,"Fomenta la participación y no hace sentir mal a nadie por equivocarse. Califica algo duro, aunque se le entiende cuando explica. Para Algoritmos es de lo mejor.",7,POSITIVO,0.88,Algoritmos,Domina el tema;Muy recomendado
+612,14,8,"Deja bastante tarea, pero sí ayuda a llegar preparado al final. Tiene mucha paciencia con los que nos cuesta el curso. Depende de cómo aprendas tú.",6,POSITIVO,0.64,Algoritmos,Clases dinámicas;Desorganizado
+613,11,1,Es tolerante cuando tienes algún problema y le avisas a tiempo. Volvería a llevar un curso con ella.,9,POSITIVO,0.82,Cálculo 1,Tolerante;Clases dinámicas;Califica justo
+614,16,8,Tiene mucha paciencia con los que nos cuesta el curso. Ojalá dicte más cursos.,10,POSITIVO,0.92,Algoritmos,Exigente pero justo;Clases dinámicas
+615,16,21,"No explica bien, solo lee las diapositivas. Pone trabajos grupales enormes con muy poco tiempo. No lo recomendaría para Matemática Discreta.",4,NEGATIVO,0.88,Matemática Discreta,Desorganizado
+616,2,16,"Hace que un curso pesado se sienta llevadero. Si llevas Matemática Discreta con ella, vas a aprender de verdad.",9,POSITIVO,0.96,Matemática Discreta,Domina el tema;Paciente
+617,8,1,Hace que un curso pesado se sienta llevadero. Tiene mucha paciencia con los que nos cuesta el curso. Ojalá dicte más cursos.,10,POSITIVO,0.88,Cálculo 1,Clases dinámicas
+618,3,20,"Siempre responde las dudas, incluso fuera de clase por el aula virtual. Ojalá dicte más cursos.",7,POSITIVO,0.96,Matemática Discreta,Domina el tema;Explica muy bien;Es puntual
+619,3,4,"Da retroalimentación de los trabajos, sabes exactamente en qué fallaste. Para Cálculo 1 es de lo mejor.",10,POSITIVO,0.92,Cálculo 1,Se preocupa por sus alumnos;Califica justo;Exigente pero justo
+620,6,3,"Sus clases son muy aburridas, cuesta mantenerse atento. Ojalá mejore para los siguientes ciclos.",4,NEGATIVO,0.90,Cálculo 1,Deja mucha tarea;Califica duro;Poco claro al explicar
+621,17,16,"Organiza bien el curso desde la primera semana, todo claro. Volvería a llevar un curso con ella.",7,POSITIVO,0.90,Matemática Discreta,Clases dinámicas
+622,12,22,"Es tolerante cuando tienes algún problema y le avisas a tiempo. Es buena persona, aunque sus exámenes son bastante difíciles. Si llevas Matemática Discreta con ella, vas a aprender de verdad.",8,POSITIVO,0.92,Matemática Discreta,
+623,15,16,Llega puntual y aprovecha bien las dos horas de clase. Volvería a llevar un curso con ella.,9,POSITIVO,0.87,Matemática Discreta,Resuelve dudas;Tolerante
+624,5,10,Explica con ejemplos de la vida real y así todo se entiende mejor. Sus explicaciones en la pizarra son clarísimas. Ojalá dicte más cursos.,10,POSITIVO,0.87,Algoritmos,Califica justo
+625,6,5,"No acepta sugerencias de los alumnos para mejorar la clase. Las notas las sube tardísimo, no sabes cómo vas en el curso.",4,NEGATIVO,0.79,Cálculo 2,Deja mucha tarea
+626,20,27,"Sabe mucho, pero le cuesta explicar a los que van más lento. Muy buena onda, pero sin dejar de enseñar en serio. No es malo, pero hay mejores opciones para Física 1.",6,POSITIVO,0.53,Física 1,
+627,4,29,"Sabe mucho, pero le cuesta explicar a los que van más lento. Explica con ejemplos de la vida real y así todo se entiende mejor. Se puede llevar.",6,POSITIVO,0.62,Redes y Comunicaciones,Muy recomendado;Clases aburridas
+628,9,24,"Da retroalimentación de los trabajos, sabes exactamente en qué fallaste. Gracias a ella aprobé Física 1 sin problemas.",7,POSITIVO,0.81,Física 1,Paciente;Clases dinámicas;Resuelve dudas
+629,12,19,"Deja bastante tarea, pero sí ayuda a llegar preparado al final. Las notas las sube tardísimo, no sabes cómo vas en el curso. Depende de cómo aprendas tú.",5,NEGATIVO,0.48,Matemática Discreta,Se preocupa por sus alumnos
+630,20,4,"Explica bien la teoría, pero los ejercicios casi no los practica. Explica con ejemplos de la vida real y así todo se entiende mejor. Depende de cómo aprendas tú.",6,NEUTRAL,0.64,Cálculo 1,Califica justo;Califica duro
+631,13,28,"Califica justo, si estudias te va bien. Sus clases son ordenadas y siempre sube el material a tiempo. Ojalá dicte más cursos.",8,POSITIVO,0.79,Redes y Comunicaciones,Buen material de clase;Resuelve dudas;Es puntual
+632,18,24,"Deja prácticas parecidas al examen, así uno llega preparado. Se preocupa de verdad por que aprendamos, pregunta si todos entendieron. Si llevas Física 1 con ella, vas a aprender de verdad.",7,POSITIVO,0.79,Física 1,Es puntual
+633,2,26,"Muy buena onda, pero sin dejar de enseñar en serio. Sus diapositivas y ejercicios resueltos me salvaron para el parcial.",10,POSITIVO,0.98,Física 1,Resuelve dudas;Califica justo;Clases dinámicas
+634,16,20,"Muy buena onda, pero sin dejar de enseñar en serio.",10,POSITIVO,0.85,Matemática Discreta,Domina el tema;Califica justo;Explica muy bien
+635,3,22,"Deja prácticas parecidas al examen, así uno llega preparado. Es exigente pero justo, aprendí bastante. Volvería a llevar un curso con ella.",9,POSITIVO,0.83,Matemática Discreta,
+636,2,30,Sus diapositivas y ejercicios resueltos me salvaron para el parcial. Ojalá dicte más cursos.,10,POSITIVO,0.90,Redes y Comunicaciones,Califica justo;Resuelve dudas
+637,6,29,"Los exámenes no tienen nada que ver con lo que enseña en clase. Sus criterios de evaluación no son claros. Si puedes elegir otro horario de Redes y Comunicaciones, mejor.",4,NEGATIVO,0.91,Redes y Comunicaciones,Deja mucha tarea;Llega tarde
+638,14,25,"Explica con ejemplos de la vida real y así todo se entiende mejor. El profe explica muy bien, se nota que domina el tema. 100% recomendado.",7,POSITIVO,0.81,Física 1,Explica muy bien;Responde rápido;Es puntual
+639,2,8,"La recomiendo full, de lo mejor que he tenido en la UPC. Ojalá dicte más cursos.",7,POSITIVO,0.88,Algoritmos,
+640,2,5,"Normal, cumple con el sílabo pero sin nada especial. Se puede llevar.",6,POSITIVO,0.53,Cálculo 2,
+641,19,17,"Siempre responde las dudas, incluso fuera de clase por el aula virtual. Sus explicaciones en la pizarra son clarísimas. Para Base de Datos es de lo mejor.",7,POSITIVO,0.84,Base de Datos,
+642,15,1,"Muy buena onda, pero sin dejar de enseñar en serio. La profe explica muy bien, se nota que domina el tema. Ojalá dicte más cursos.",10,POSITIVO,0.94,Cálculo 1,Paciente
+643,3,29,"Lo recomiendo full, de lo mejor que he tenido en la UPC. 100% recomendado.",7,POSITIVO,0.90,Redes y Comunicaciones,
+644,14,16,"Siempre responde las dudas, incluso fuera de clase por el aula virtual. Fomenta la participación y no hace sentir mal a nadie por equivocarse. Volvería a llevar un curso con ella.",10,POSITIVO,0.88,Matemática Discreta,Resuelve dudas;Responde rápido;Clases dinámicas
+645,4,11,"Es exigente pero justo, aprendí bastante. Lo recomiendo full, de lo mejor que he tenido en la UPC. 100% recomendado.",7,POSITIVO,0.78,Base de Datos,
+646,17,21,"Normal, cumple con el sílabo pero sin nada especial. Depende de cómo aprendas tú.",5,NEGATIVO,0.61,Matemática Discreta,Tolerante;Deja mucha tarea
+647,3,6,"Es muy paciente, te explica las veces que sea necesario. Da retroalimentación de los trabajos, sabes exactamente en qué fallaste. Si llevas Algoritmos con él, vas a aprender de verdad.",9,POSITIVO,0.93,Algoritmos,Domina el tema;Buen material de clase;Resuelve dudas
+648,20,16,"Califica algo duro, aunque se le entiende cuando explica. Sus clases son súper dinámicas, nunca me aburrí. Se puede llevar.",6,POSITIVO,0.47,Matemática Discreta,Responde rápido
+649,7,8,"Es exigente pero justo, aprendí bastante. Sus clases son súper dinámicas, nunca me aburrí. Califica algo duro, aunque se le entiende cuando explica. Si llevas Algoritmos con ella, vas a aprender de verdad.",7,POSITIVO,0.92,Algoritmos,Explica muy bien
+650,15,26,"Se preocupa de verdad por que aprendamos, pregunta si todos entendieron. Llega puntual y aprovecha bien las dos horas de clase. 100% recomendada.",9,POSITIVO,0.83,Física 1,Domina el tema;Resuelve dudas
+651,12,11,"Califica justo, si estudias te va bien. Llega puntual y aprovecha bien las dos horas de clase. Deja bastante tarea, pero sí ayuda a llegar preparado al final. Ojalá dicte más cursos.",8,POSITIVO,0.87,Base de Datos,Explica muy bien;Resuelve dudas
+652,5,14,"Califica justo, si estudias te va bien. Su material es bueno, pero las clases a veces se alargan demasiado. Ojalá dicte más cursos.",7,POSITIVO,0.81,Base de Datos,Califica justo
+653,7,26,"Sus clases son ordenadas y siempre sube el material a tiempo. Explica con ejemplos de la vida real y así todo se entiende mejor. Si llevas Física 1 con ella, vas a aprender de verdad.",7,POSITIVO,0.81,Física 1,
+654,10,29,"Califica muy duro y no explica por qué te baja puntos. Sus clases son muy aburridas, cuesta mantenerse atento. Si puedes elegir otro horario de Redes y Comunicaciones, mejor.",3,NEGATIVO,0.76,Redes y Comunicaciones,
+655,1,7,No acepta sugerencias de los alumnos para mejorar la clase. Falta seguido y las clases de recuperación son a horas imposibles. Me costó mucho aprobar Algoritmos así.,4,NEGATIVO,0.97,Algoritmos,No responde mensajes;Llega tarde;Deja mucha tarea
+656,9,30,"Da retroalimentación de los trabajos, sabes exactamente en qué fallaste. Explica con ejemplos de la vida real y así todo se entiende mejor.",9,POSITIVO,0.98,Redes y Comunicaciones,Exigente pero justo
+657,20,5,"El profe explica muy bien, se nota que domina el tema.",8,POSITIVO,0.90,Cálculo 2,Domina el tema;Se preocupa por sus alumnos;Clases dinámicas
+658,11,7,Cuando le preguntas algo responde de mala gana. Me costó mucho aprobar Algoritmos así.,4,NEGATIVO,0.76,Algoritmos,Llega tarde
+659,6,21,Te motiva a investigar más allá de lo que entra en el examen. 100% recomendado.,7,POSITIVO,0.76,Matemática Discreta,Es puntual;Resuelve dudas
+660,4,25,"Su material es bueno, pero las clases a veces se alargan demasiado. Igual se aprueba si te organizas.",5,NEGATIVO,0.53,Física 1,Resuelve dudas;Deja mucha tarea
+661,11,6,"Es muy paciente, te explica las veces que sea necesario. Es tolerante cuando tienes algún problema y le avisas a tiempo. 100% recomendado.",10,POSITIVO,0.85,Algoritmos,Clases dinámicas;Responde rápido
+662,3,9,"Te motiva a investigar más allá de lo que entra en el examen. Hace que un curso pesado se sienta llevadero. Si llevas Algoritmos con él, vas a aprender de verdad.",9,POSITIVO,0.77,Algoritmos,Explica muy bien;Se preocupa por sus alumnos
+663,8,8,"Muy buena onda, pero sin dejar de enseñar en serio. Gracias a ella aprobé Algoritmos sin problemas.",9,POSITIVO,0.78,Algoritmos,
+664,7,2,"El curso es pesado y el profe no lo hace más fácil, pero tampoco es malo. No es malo, pero hay mejores opciones para Cálculo 1.",5,NEGATIVO,0.47,Cálculo 1,Se preocupa por sus alumnos;Califica duro
+665,8,28,"Responde los correos rápido, eso se agradece un montón. La recomiendo full, de lo mejor que he tenido en la UPC.",10,POSITIVO,0.90,Redes y Comunicaciones,Domina el tema
+666,20,19,"Normal, cumple con el sílabo pero sin nada especial. Califica justo, si estudias te va bien.",6,POSITIVO,0.66,Matemática Discreta,Responde rápido;Poco claro al explicar
+667,15,18,"Te motiva a investigar más allá de lo que entra en el examen. Siempre responde las dudas, incluso fuera de clase por el aula virtual. Gracias a ella aprobé Matemática Discreta sin problemas.",10,POSITIVO,0.93,Matemática Discreta,Clases dinámicas;Tolerante
+668,9,7,Falta seguido y las clases de recuperación son a horas imposibles. Pone trabajos grupales enormes con muy poco tiempo. Me costó mucho aprobar Algoritmos así.,4,NEGATIVO,0.90,Algoritmos,
+669,16,30,"Tiene mucha paciencia con los que nos cuesta el curso. Si llevas Redes y Comunicaciones con ella, vas a aprender de verdad.",8,POSITIVO,0.79,Redes y Comunicaciones,
+670,4,24,"Organiza bien el curso desde la primera semana, todo claro. Te motiva a investigar más allá de lo que entra en el examen. Es exigente; si no estudias desde el inicio te complicas. Si llevas Física 1 con ella, vas a aprender de verdad.",8,POSITIVO,0.79,Física 1,Es puntual;Se preocupa por sus alumnos
+671,1,2,"Deja bastante tarea, pero sí ayuda a llegar preparado al final. Explica todo muy enredado, terminé aprendiendo con videos de YouTube.",5,NEGATIVO,0.59,Cálculo 1,Clases dinámicas;Clases aburridas
+672,7,15,"El curso es pesado y el profe no lo hace más fácil, pero tampoco es malo. Se preocupa de verdad por que aprendamos, pregunta si todos entendieron. Se puede llevar.",6,POSITIVO,0.57,Matemática Discreta,Resuelve dudas;Califica duro
+673,17,14,"Su material es bueno, pero las clases a veces se alargan demasiado. Igual se aprueba si te organizas.",5,NEGATIVO,0.59,Base de Datos,Exigente pero justo;No responde mensajes
+674,12,2,"Deja prácticas parecidas al examen, así uno llega preparado. Para Cálculo 1 es de lo mejor.",10,POSITIVO,0.75,Cálculo 1,
+675,2,12,"Te motiva a investigar más allá de lo que entra en el examen. La recomiendo full, de lo mejor que he tenido en la UPC. Ojalá dicte más cursos.",9,POSITIVO,0.79,Base de Datos,Muy recomendado;Tolerante;Buen material de clase
+676,17,11,"Normal, cumple con el sílabo pero sin nada especial. Sus clases son muy aburridas, cuesta mantenerse atento. No es malo, pero hay mejores opciones para Base de Datos.",5,NEGATIVO,0.54,Base de Datos,Se preocupa por sus alumnos;Califica duro
+677,14,10,Tiene mucha paciencia con los que nos cuesta el curso. Fomenta la participación y no hace sentir mal a nadie por equivocarse. Ojalá dicte más cursos.,9,POSITIVO,0.81,Algoritmos,Es puntual;Se preocupa por sus alumnos
+678,4,13,No acepta sugerencias de los alumnos para mejorar la clase. Deja demasiada tarea para un curso de pocos créditos. Me costó mucho aprobar Base de Datos así.,3,NEGATIVO,0.86,Base de Datos,Llega tarde;Desorganizado;Clases aburridas
+679,20,12,"Sus clases son ordenadas y siempre sube el material a tiempo. Si llevas Base de Datos con ella, vas a aprender de verdad.",8,POSITIVO,0.74,Base de Datos,Explica muy bien;Buen material de clase
+680,18,16,Es tolerante cuando tienes algún problema y le avisas a tiempo. Para Matemática Discreta es de lo mejor.,9,POSITIVO,0.76,Matemática Discreta,Muy recomendado
+681,18,10,"Sus explicaciones en la pizarra son clarísimas. Responde los correos rápido, eso se agradece un montón. 100% recomendada.",9,POSITIVO,0.83,Algoritmos,Es puntual
+682,5,30,Sus explicaciones en la pizarra son clarísimas. Volvería a llevar un curso con ella.,7,POSITIVO,0.93,Redes y Comunicaciones,
+683,13,3,"Falta seguido y las clases de recuperación son a horas imposibles. Las notas las sube tardísimo, no sabes cómo vas en el curso. Ojalá mejore para los siguientes ciclos.",4,NEGATIVO,0.98,Cálculo 1,Llega tarde
+684,17,6,Sus diapositivas y ejercicios resueltos me salvaron para el parcial. Volvería a llevar un curso con él.,9,POSITIVO,0.97,Algoritmos,Resuelve dudas;Clases dinámicas
+685,10,9,"Muy buena onda, pero sin dejar de enseñar en serio. Explica con ejemplos de la vida real y así todo se entiende mejor. El curso es pesado y el profe no lo hace más fácil, pero tampoco es malo. 100% recomendado.",8,POSITIVO,0.83,Algoritmos,Explica muy bien;Exigente pero justo
+686,13,29,"Deja demasiada tarea para un curso de pocos créditos. Pone trabajos grupales enormes con muy poco tiempo. Si puedes elegir otro horario de Redes y Comunicaciones, mejor.",4,NEGATIVO,0.96,Redes y Comunicaciones,Poco claro al explicar;No responde mensajes
+687,4,21,No acepta sugerencias de los alumnos para mejorar la clase. No lo recomendaría para Matemática Discreta.,4,NEGATIVO,0.74,Matemática Discreta,
+688,15,15,"Califica algo duro, aunque se le entiende cuando explica. Igual se aprueba si te organizas.",6,POSITIVO,0.54,Matemática Discreta,Buen material de clase;Poco claro al explicar
+689,16,29,"Es muy desorganizado, cambia las fechas de las entregas a cada rato. Ojalá mejore para los siguientes ciclos.",4,NEGATIVO,0.92,Redes y Comunicaciones,Califica duro;Desorganizado
+690,7,16,"Se preocupa de verdad por que aprendamos, pregunta si todos entendieron. Es tolerante cuando tienes algún problema y le avisas a tiempo. Para Matemática Discreta es de lo mejor.",10,POSITIVO,0.83,Matemática Discreta,Responde rápido;Buen material de clase;Muy recomendado
+691,5,27,"Es muy paciente, te explica las veces que sea necesario. Llega puntual y aprovecha bien las dos horas de clase. Volvería a llevar un curso con él.",10,POSITIVO,0.79,Física 1,Explica muy bien;Domina el tema
+692,10,20,Te motiva a investigar más allá de lo que entra en el examen. Sus explicaciones en la pizarra son clarísimas. Volvería a llevar un curso con ella.,9,POSITIVO,0.75,Matemática Discreta,
+693,3,27,"Es exigente pero justo, aprendí bastante. Volvería a llevar un curso con él.",7,POSITIVO,0.87,Física 1,Califica justo;Se preocupa por sus alumnos
+694,20,8,"Hace que un curso pesado se sienta llevadero. La profe explica muy bien, se nota que domina el tema. Gracias a ella aprobé Algoritmos sin problemas.",9,POSITIVO,0.80,Algoritmos,Resuelve dudas;Muy recomendado
+695,4,16,"Muy buena onda, pero sin dejar de enseñar en serio. Gracias a ella aprobé Matemática Discreta sin problemas.",9,POSITIVO,0.94,Matemática Discreta,Explica muy bien;Tolerante;Paciente
+696,13,14,"La profe explica muy bien, se nota que domina el tema. Si llevas Base de Datos con ella, vas a aprender de verdad.",7,POSITIVO,0.77,Base de Datos,Es puntual;Domina el tema;Paciente
+697,20,14,"Da retroalimentación de los trabajos, sabes exactamente en qué fallaste. Fomenta la participación y no hace sentir mal a nadie por equivocarse. Gracias a ella aprobé Base de Datos sin problemas.",7,POSITIVO,0.86,Base de Datos,Responde rápido;Resuelve dudas
+698,15,30,Es tolerante cuando tienes algún problema y le avisas a tiempo. Gracias a ella aprobé Redes y Comunicaciones sin problemas.,7,POSITIVO,0.76,Redes y Comunicaciones,Es puntual
+699,17,4,"Sus clases son súper dinámicas, nunca me aburrí. Gracias a ella aprobé Cálculo 1 sin problemas.",8,POSITIVO,0.91,Cálculo 1,Buen material de clase;Es puntual;Resuelve dudas
+700,5,7,"Llega tarde casi todas las clases y luego se queda sin tiempo para el tema. Deja demasiada tarea para un curso de pocos créditos. Si puedes elegir otro horario de Algoritmos, mejor.",1,NEGATIVO,0.78,Algoritmos,Poco claro al explicar;Deja mucha tarea;Clases aburridas
+701,19,18,"Normal, cumple con el sílabo pero sin nada especial. Siempre responde las dudas, incluso fuera de clase por el aula virtual. Se puede llevar.",6,POSITIVO,0.61,Matemática Discreta,
+702,2,7,"Explica bien la teoría, pero los ejercicios casi no los practica. Depende de cómo aprendas tú.",5,NEGATIVO,0.49,Algoritmos,
+703,6,18,"Es tolerante cuando tienes algún problema y le avisas a tiempo. Me ayudó a entender temas que en el colegio nunca capté. Al inicio parece estricta, luego entiendes su forma de enseñar. 100% recomendada.",7,POSITIVO,0.77,Matemática Discreta,Domina el tema
+704,7,6,"Te motiva a investigar más allá de lo que entra en el examen. Lo recomiendo full, de lo mejor que he tenido en la UPC.",9,POSITIVO,0.74,Algoritmos,Domina el tema
+705,20,17,"Sus diapositivas y ejercicios resueltos me salvaron para el parcial. Es exigente; si no estudias desde el inicio te complicas. Si llevas Base de Datos con él, vas a aprender de verdad.",8,POSITIVO,0.94,Base de Datos,Responde rápido
+706,17,2,"Me ayudó a entender temas que en el colegio nunca capté. Responde los correos rápido, eso se agradece un montón. Para Cálculo 1 es de lo mejor.",10,POSITIVO,0.84,Cálculo 1,
+707,19,10,Sus diapositivas y ejercicios resueltos me salvaron para el parcial. Gracias a ella aprobé Algoritmos sin problemas.,10,POSITIVO,0.88,Algoritmos,Responde rápido;Domina el tema
+708,12,30,"Siempre responde las dudas, incluso fuera de clase por el aula virtual. 100% recomendada.",9,POSITIVO,0.76,Redes y Comunicaciones,
+709,12,4,"Es muy paciente, te explica las veces que sea necesario. Tiene mucha paciencia con los que nos cuesta el curso.",7,POSITIVO,0.85,Cálculo 1,Domina el tema;Responde rápido
+710,9,26,"Sus clases son súper dinámicas, nunca me aburrí. Ojalá dicte más cursos.",9,POSITIVO,0.84,Física 1,Tolerante;Muy recomendado
+711,20,10,"La profesora una irresponsable completamente, no sabe ni su propio curso",1,SIN_ANALIZAR,0.00,Algoritmos,Llega tarde;Califica duro;No responde mensajes
+712,20,25,no,1,SIN_ANALIZAR,0.00,Física 1,
+713,20,6,el peor profe del mundo,1,SIN_ANALIZAR,0.00,Algoritmos,Llega tarde;No responde mensajes;Desorganizado
+714,20,16,Simplemente no te inscribas con ella,1,SIN_ANALIZAR,0.00,Matemática Discreta,Califica duro
+715,20,29,buenisimoo,10,SIN_ANALIZAR,0.00,Redes y Comunicaciones,Explica muy bien
+716,21,22,"la profesora explica bien, siempre es puntual y nunca falta. la recomiendo muchisimo si enserio buscas aprender",9,SIN_ANALIZAR,0.00,Matemática Discreta,Explica muy bien;Tolerante;Domina el tema

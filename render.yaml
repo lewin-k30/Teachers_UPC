@@ -1,0 +1,17 @@
+# Configuración para Render (New > Blueprint). Crea el servicio web con todo listo;
+# solo te pedirá pegar tu GEMINI_API_KEY.
+services:
+  - type: web
+    name: teachers-upc
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements-render.txt
+    # 1 solo worker: los datos están en archivos .csv y varios workers los corromperían.
+    startCommand: gunicorn app:app --workers 1 --threads 4 --timeout 120
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: SECRET_KEY
+        generateValue: true
+      - key: SENTIMIENTO_BACKEND
+        value: gemini

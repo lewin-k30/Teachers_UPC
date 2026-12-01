@@ -1,0 +1,13 @@
+# Entorno virtual y claves (NUNCA subir .env a GitHub)
+.venv/
+venv/
+.env
+
+# Archivos generados por Python
+__pycache__/
+*.pyc
+
+# Archivos del sistema
+desktop.ini
+Thumbs.db
+.DS_Store

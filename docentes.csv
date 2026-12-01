@@ -1,0 +1,31 @@
+id,nombre,cursos,foto
+1,Ana Sofía Pérez Mendoza,Cálculo 1,docentem1.jpg
+2,Luis Alberto Gómez Salazar,Cálculo 1,docenteh1.jpg
+3,Lara Valentina Espinoza Ríos,Cálculo 1,docentem2.jpg
+4,Adriana Camila López Chávez,Cálculo 1,docentem3.jpg
+5,David Alejandro Sánchez Torres,Cálculo 2,docenteh2.jpg
+6,Roberto Carlos Dávila Huamán,Algoritmos,docenteh3.jpg
+7,Jorge Eduardo Suárez Vargas,Algoritmos,docenteh4.jpg
+8,Camila Fernanda Mendoza,Algoritmos,docentem4.jpg
+9,Mateo Sebastián Vargas Paredes,Algoritmos,docenteh5.jpg
+10,Valeria Alejandra Rojas Flores,Algoritmos,docentem5.jpg
+11,Sebastián Alonso Torres Medina,Base de Datos,docenteh6.jpg
+12,Sofía Gabriela Castro Herrera,Base de Datos,docentem6.jpg
+13,Diego Fernando Morales Quispe,Base de Datos,docenteh7.jpg
+14,Fernanda Lucía Quispe León,Base de Datos,docentem7.jpg
+15,Alejandro Daniel Chávez Ortiz,Matemática Discreta,docenteh8.jpg
+16,Gabriela Patricia Paredes Silva,Matemática Discreta,docentem8.jpg
+17,Carlos Enrique Huamán,Base de Datos,docenteh9.jpg
+18,Mariana Isabel Salazar Vega,Matemática Discreta,docentem9.jpg
+19,Andrés Felipe Flores Campos,Matemática Discreta,docenteh10.jpg
+20,Lucía Carolina Herrera Cruz,Matemática Discreta,docentem10.jpg
+21,Ricardo José Medina Navarro,Matemática Discreta,docenteh11.jpg
+22,Natalia Andrea Silva Reyes,Matemática Discreta,docentem11.jpg
+23,Fernando Javier León,Física 1,docenteh12.jpg
+24,Daniela Beatriz Ortiz Rojas,Física 1,docentem12.jpg
+25,Javier Antonio Campos Morales,Física 1,docenteh13.jpg
+26,Paula Jimena Ríos Castro,Física 1,docentem13.jpg
+27,Martín Nicolás Vega Gómez,Física 1,docenteh14.jpg
+28,Andrea Milagros Cruz Pérez,Redes y Comunicaciones,docentem14.jpg
+29,Esteban Mauricio Navarro,Redes y Comunicaciones,docenteh15.jpg
+30,Claudia Marcela Reyes Suárez,Redes y Comunicaciones,docentem15.jpg

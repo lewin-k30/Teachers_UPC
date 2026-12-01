@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Teacher UPC - Encuentra y califica a tus profesores</title>
+    <meta name="description" content="Consulta opiniones, experiencias y calificaciones de otros estudiantes de la UPC.">
+    <link rel="icon" type="image/png" href="{{ url_for('static', filename='imagenes/logo.png') }}">
+
+    <!-- Estilos -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+
+    <!-- Iconos -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <header class="header">
+
+        <a class="logo" href="/" aria-label="Teacher UPC, inicio">
+            <img src="{{ url_for('static', filename='imagenes/logo.png') }}" alt="Logo de Teacher UPC">
+            <h2>Teacher UPC</h2>
+        </a>
+
+        <div class="header-info">
+
+            <div class="stat">
+                <i class="fa-solid fa-users"></i>
+                <div>
+                    <strong id="totalProfesores">0</strong>
+                    <span>Profesores</span>
+                </div>
+            </div>
+
+            <div class="stat">
+                <i class="fa-solid fa-comments"></i>
+                <div>
+                    <strong id="totalComentarios">0</strong>
+                    <span>Comentarios</span>
+                </div>
+            </div>
+
+            <span id="saludoUsuario" class="saludo" hidden></span>
+
+            <button id="btnAbrirLogin" class="register-btn btn-claro">Iniciar sesión</button>
+            <button id="btnAbrirRegistro" class="register-btn">Registrarse</button>
+            <button id="btnLogout" class="register-btn" hidden>
+                <i class="fa-solid fa-right-from-bracket"></i> Cerrar sesión
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- PRESENTACIÓN PRINCIPAL -->
+    <section class="hero">
+
+        <div class="hero-text">
+            <h1>
+                Encuentra y conoce a
+                <span>tus profesores</span>
+            </h1>
+
+            <p id="textoHero">
+                Consulta opiniones, experiencias y calificaciones
+                de otros estudiantes de la UPC.
+            </p>
+
+            <div class="orange-line"></div>
+        </div>
+
+        <div class="hero-image">
+            <img src="{{ url_for('static', filename='imagenes/fondodetexto.png') }}" alt="">
+        </div>
+
+    </section>
+
+
+    <!-- BUSCADOR -->
+    <section class="search-section">
+
+        <div class="search-title">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <h2>Teacher UPC</h2>
+        </div>
+
+        <div class="search-box">
+
+            <div class="input-container">
+                <i class="fa-solid fa-chalkboard-user"></i>
+                <input
+                    type="search"
+                    id="searchInput"
+                    placeholder="Escribe el nombre del profesor o curso..."
+                    aria-label="Buscar profesor o curso"
+                >
+            </div>
+
+            <button id="searchButton">
+                <i class="fa-solid fa-magnifying-glass"></i> Buscar
+            </button>
+
+            <button id="btnTodos" class="btn-blanco">
+                <i class="fa-solid fa-list"></i> Ver todos
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTENIDO INFERIOR -->
+    <main class="main-content">
+
+        <!-- ASISTENTE IA -->
+        <section class="ai-panel">
+
+            <div class="ai-header">
+
+                <img src="{{ url_for('static', filename='imagenes/imgIA.png') }}" alt="Aria, asistente IA">
+
+                <div>
+                    <h2>Aria</h2>
+
+                    <p>
+                        ¿No sabes qué profesor elegir?
+                        Pregúntale a Aria, nuestra asistente IA.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="ai-message">
+                <i class="fa-solid fa-comment-dots"></i>
+                <p>¡Hola! Soy Aria. ¿En qué puedo ayudarte?</p>
+            </div>
+
+            <div class="sugerencias" aria-label="Preguntas sugeridas">
+                <button type="button" class="chip" data-pregunta="¿Cuál es el Top 5 de profesores?">Top 5 de profesores</button>
+                <button type="button" class="chip" data-pregunta="¿Qué profesor es el mejor para Cálculo?">Mejor en Cálculo</button>
+                <button type="button" class="chip" data-pregunta="¿Qué profesor es el mejor para Algoritmos?">Mejor en Algoritmos</button>
+            </div>
+
+            <div class="ai-acciones">
+                <button type="button" id="reiniciarIA" class="btn-reiniciar">
+                    <i class="fa-solid fa-rotate-right"></i> Nueva conversación
+                </button>
+            </div>
+
+            <div id="chatIA" class="chat-ia" aria-live="polite"></div>
+
+            <form id="formIA" class="ai-input">
+
+                <input
+                    type="text"
+                    id="aiInput"
+                    placeholder="Escríbele a Aria..."
+                    autocomplete="off"
+                    aria-label="Mensaje para Aria"
+                >
+
+                <button type="submit" id="aiButton" aria-label="Enviar pregunta">
+                    <i class="fa-solid fa-paper-plane"></i>
+                </button>
+
+            </form>
+
+        </section>
+
+
+        <!-- RESULTADOS DE BÚSQUEDA -->
+        <section class="results-panel">
+
+            <div class="results-header">
+
+                <div class="star-icon">
+                    <i class="fa-solid fa-star"></i>
+                </div>
+
+                <div>
+                    <h2>Resultados de búsqueda <small id="contadorResultados"></small></h2>
+                </div>
+
+                <div class="filtros" id="filtros" hidden>
+                    <label>Curso
+                        <select id="filtroCurso"><option value="">Todos</option></select>
+                    </label>
+                    <label>Ordenar por
+                        <select id="ordenResultados">
+                            <option value="mejor">Mejor calificados</option>
+                            <option value="opiniones">Más opiniones</option>
+                            <option value="az">Nombre (A-Z)</option>
+                        </select>
+                    </label>
+                </div>
+
+            </div>
+
+            <!-- CONTENEDOR DE RESULTADOS -->
+            <div id="results"></div>
+
+        </section>
+
+    </main>
+
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="footer">
+        <div class="footer-marca">
+            <strong>Teacher UPC</strong>
+            <span>Opiniones de alumnos para alumnos.</span>
+        </div>
+        <a href="#" id="abrirTerminos">Términos y normas</a>
+        <p>© 2026 Teacher UPC. Proyecto académico.</p>
+    </footer>
+
+
+    <!-- VENTANA DE INICIO DE SESIÓN / REGISTRO -->
+    <div id="modalAuth" class="profile-modal">
+        <div class="profile-modal-content modal-pequeno" role="dialog" aria-modal="true" aria-labelledby="tituloAuth">
+
+            <button id="cerrarAuth" class="close-profile" aria-label="Cerrar">&times;</button>
+
+            <h2 id="tituloAuth">Iniciar sesión</h2>
+
+            <form id="formAuth" class="form-auth" autocomplete="on">
+                <label id="campoNombre" hidden>Nombre completo
+                    <input type="text" id="authNombre" autocomplete="name">
+                </label>
+                <label>Correo institucional
+                    <input type="email" id="authCorreo" autocomplete="email" required>
+                </label>
+                <label>Contraseña
+                    <input type="password" id="authClave" autocomplete="current-password" required>
+                </label>
+                <p id="errorAuth" class="mensaje-error" role="alert" hidden></p>
+                <button type="submit" id="btnEnviarAuth" class="btn-naranja">Entrar</button>
+            </form>
+
+            <p class="cambiar-auth">
+                <span id="textoCambiar">¿No tienes cuenta?</span>
+                <a href="#" id="linkCambiarAuth">Crear cuenta</a>
+            </p>
+
+        </div>
+    </div>
+
+
+    <!-- VENTANA DE PERFIL DEL PROFESOR -->
+    <div id="profileModal" class="profile-modal">
+        <div class="profile-modal-content" role="dialog" aria-modal="true" aria-labelledby="nombrePerfil">
+
+            <button id="cerrarPerfil" class="close-profile" aria-label="Cerrar perfil">&times;</button>
+
+            <div class="profile-top">
+
+                <img id="fotoPerfil" src="" alt="Foto del profesor" class="profile-photo">
+
+                <div class="profile-data">
+                    <h2 id="nombrePerfil"></h2>
+                    <p id="cursoPerfil"></p>
+                    <div id="notaPerfil" class="profile-total-rating"></div>
+                    <span id="cantidadComentarios" class="profile-comment-count"></span>
+                </div>
+
+            </div>
+
+            <!-- Frases que más eligieron los alumnos -->
+            <div id="etiquetasTop" class="etiquetas-top" hidden>
+                <span class="etiquetas-top-titulo">Lo que más destacan los alumnos:</span>
+                <div id="etiquetasTopLista" class="lista-etiquetas"></div>
+            </div>
+
+            <div id="distribucion" class="distribucion" aria-label="Distribución de puntajes"></div>
+
+            <!-- BOTÓN PARA ABRIR EL FORMULARIO -->
+            <button type="button" id="btnAbrirOpinion" class="btn-naranja btn-abrir-opinion">
+                <i class="fa-solid fa-pen-to-square"></i> Publicar una opinión
+            </button>
+
+            <!-- FORMULARIO DE OPINIÓN -->
+            <form id="formOpinion" class="panel-opinion" hidden novalidate>
+
+                <div class="panel-opinion-cabecera">
+                    <h3>Tu opinión sobre <span id="nombreFormulario"></span></h3>
+                    <p>Tu nombre no se mostrará a otros estudiantes.</p>
+                </div>
+
+                <!-- 1. Curso -->
+                <div class="campo-opinion">
+                    <label for="cursoOpinion" class="titulo-campo">
+                        <span class="numero-paso">1</span> ¿Qué curso llevaste con este docente?
+                    </label>
+                    <input type="text" id="cursoOpinion" list="listaCursosDocente" maxlength="60"
+                        placeholder="Ej.: Cálculo 1" autocomplete="off">
+                    <datalist id="listaCursosDocente"></datalist>
+                </div>
+
+                <!-- 2. Puntaje -->
+                <div class="campo-opinion">
+                    <span class="titulo-campo" id="tituloPuntaje">
+                        <span class="numero-paso">2</span> ¿Qué puntaje le das? (1 a {{ puntaje_maximo }})
+                    </span>
+                    <div class="fila-estrellas">
+                        <div class="selector-estrellas" id="estrellas" role="radiogroup" aria-labelledby="tituloPuntaje">
+                            {% for n in range(1, puntaje_maximo + 1) %}
+                            <button type="button" role="radio" aria-checked="false" data-valor="{{ n }}"
+                                aria-label="{{ n }} de {{ puntaje_maximo }}">★</button>
+                            {% endfor %}
+                        </div>
+                        <span id="textoPuntaje" class="texto-puntaje">Elige de 1 a {{ puntaje_maximo }} estrellas</span>
+                    </div>
+                </div>
+
+                <!-- 3. Comentario -->
+                <div class="campo-opinion">
+                    <label for="textoOpinion" class="titulo-campo">
+                        <span class="numero-paso">3</span> Cuéntanos tu experiencia
+                    </label>
+                    <textarea id="textoOpinion" rows="4" maxlength="500"
+                        placeholder="¿Cómo explica? ¿Cómo evalúa? ¿Lo recomendarías? Escribe con respeto."></textarea>
+                    <div class="contador"><span id="contadorCaracteres">0</span>/500</div>
+                </div>
+
+                <!-- 4. Frases (opcional) -->
+                <div class="campo-opinion">
+                    <span class="titulo-campo">
+                        <span class="numero-paso">4</span> ¿Cómo lo describirías?
+                        <span class="opcional">Opcional · elige hasta {{ max_etiquetas }}</span>
+                        <span id="contadorEtiquetas" class="contador-etiquetas">0/{{ max_etiquetas }}</span>
+                    </span>
+                    <div id="selectorEtiquetas" class="selector-etiquetas" data-max="{{ max_etiquetas }}">
+                        <span class="grupo-etiquetas">Lo bueno</span>
+                        {% for e in etiquetas if e.tipo == "positiva" %}
+                        <button type="button" class="etiqueta etiqueta-positiva" data-etiqueta="{{ e.texto }}" aria-pressed="false">{{ e.texto }}</button>
+                        {% endfor %}
+                        <span class="grupo-etiquetas">Por mejorar</span>
+                        {% for e in etiquetas if e.tipo == "negativa" %}
+                        <button type="button" class="etiqueta etiqueta-negativa" data-etiqueta="{{ e.texto }}" aria-pressed="false">{{ e.texto }}</button>
+                        {% endfor %}
+                    </div>
+                </div>
+
+                <!-- Aviso de responsabilidad -->
+                <div class="aviso-opinion">
+                    <i class="fa-solid fa-circle-info"></i>
+                    <p>
+                        Eres responsable de lo que publicas. Las opiniones que contengan groserías, insultos,
+                        contenido sexual o íntimo, amenazas o datos personales <strong>no se publicarán</strong>
+                        y, si se detectan después, serán eliminadas y no contarán en la calificación.
+                        <a href="#" class="ver-normas">Ver normas</a>
+                    </p>
+                </div>
+
+                <p id="errorOpinion" class="mensaje-error" role="alert" hidden></p>
+
+                <div class="acciones-opinion">
+                    <button type="button" id="btnCancelarOpinion" class="btn-gris">Cancelar</button>
+                    <button type="submit" id="btnPublicar" class="btn-naranja">
+                        <i class="fa-solid fa-paper-plane"></i> Publicar opinión
+                    </button>
+                </div>
+            </form>
+
+            <hr>
+
+            <h3 class="opinions-title">Opiniones de alumnos <small id="totalOpinionesLista"></small></h3>
+
+            <div id="listaComentarios" class="opinions-list"></div>
+
+        </div>
+    </div>
+
+
+    <!-- TÉRMINOS Y NORMAS -->
+    <div id="modalTerminos" class="profile-modal">
+        <div class="profile-modal-content modal-pequeno" role="dialog" aria-modal="true" aria-labelledby="tituloTerminos">
+            <button id="cerrarTerminos" class="close-profile" aria-label="Cerrar">&times;</button>
+            <h2 id="tituloTerminos">Términos y normas</h2>
+            <ul class="lista-normas">
+                <li>Las opiniones deben basarse en tu experiencia real como alumno.</li>
+                <li>Sé respetuoso: no se permiten insultos, amenazas ni datos personales.</li>
+                <li>Las opiniones se muestran sin el nombre de quien las escribe.</li>
+                <li>Las opiniones con groserías, insultos, contenido sexual o íntimo, amenazas o datos personales no se publican; si se detectan después, se eliminan y no cuentan en la calificación.</li>
+                <li>El puntaje va de 1 a 10 estrellas.</li>
+                <li>Las calificaciones se calculan con un promedio ponderado asistido por IA para reducir sesgos.</li>
+                <li>Esta plataforma es un proyecto académico y no representa a la universidad.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div id="toasts" class="toasts" aria-live="polite"></div>
+
+    <script src="{{ url_for('static', filename='script.js') }}" defer></script>
+</body>
+</html>
